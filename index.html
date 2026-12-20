@@ -111,18 +111,7 @@ html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!import
   .hdr-txt{flex:1 1 100%!important;min-width:0!important}
   .sub{max-width:none!important}
 }
-</style><style id="sami-site-identity">
-:root{--sami-logo-position:66.666% 0%}
-.stdhdr-name{display:inline-flex!important;align-items:center;gap:8px}
-.sami-site-logo{display:inline-block;flex:0 0 42px;width:42px;height:42px;border-radius:12px;background-image:url('/brand/sami-site-logos/sprite.svg');background-size:400% 400%;background-position:var(--sami-logo-position);background-repeat:no-repeat;border:1px solid rgba(255,255,255,.28);box-shadow:0 2px 9px rgba(0,0,0,.18)}
-.sami-site-logo-small{width:34px;height:34px;flex-basis:34px;border-radius:9px}
-.stdhdr-colors{display:inline-flex!important;align-items:center;justify-content:center;width:42px;height:42px;min-width:42px}
-.stdhdr-colors img{display:none!important}
-.si-bar{display:none!important}
-.si-theme-btn{display:none!important}
-@media(max-width:430px){.sami-site-logo{width:36px;height:36px;flex-basis:36px}.stdhdr-colors{width:40px;height:40px;min-width:40px}}
-</style>
-</head>
+</style></head>
 <body>
 <style>/* ===== الهيدر المعياري — الأنماط =====
    الأيقونات: Lucide · 22px · لون واحد · بدون بيلّات ولا خلفيات.
@@ -210,25 +199,20 @@ html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!import
      الأيقونات كلها من Lucide بمساراتها الأصلية — ممنوع ترسم أي أيقونة بإيدك. -->
 <header class="stdhdr" id="stdHeader" style="background:#12333a;color:#fff">
   <div class="stdhdr-right">
-    <a class="stdhdr-name" href="/"><span class="sami-site-logo" aria-hidden="true"></span><span>روابطي</span></a>
+    <a class="stdhdr-name" href="/">روابطي</a>
     <button class="stdhdr-btn stdhdr-fav" id="stdFav" type="button" aria-label="أضف للمفضلة" title="أضف للمفضلة">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
       <span>أضف للمفضلة</span>
     </button>
   </div>
 
-  <nav class="stdhdr-left" aria-label="أدوات الموقع">
+  <nav class="stdhdr-left" id="stdTools" aria-label="أدوات الموقع">
     <button class="stdhdr-btn" id="stdIndex" type="button" aria-label="فهرس" title="فهرس">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
     </button>
     <!-- أيقونة الألوان = أيقونة الموقع اللي سامي بعتها — ممنوع التغيير -->
-    <button class="stdhdr-btn stdhdr-colors" id="stdColors" type="button" aria-label="الألوان" title="الألوان">
-      <span class="sami-site-logo sami-site-logo-small" aria-hidden="true"></span>
-    </button>
-    <button class="stdhdr-btn" id="stdLang" type="button" aria-label="اللغات" title="اللغات">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
-    </button>
-    <button class="stdhdr-btn" id="stdShare" type="button" aria-label="مشاركة" title="مشاركة">
+    <button class="stdhdr-btn stdhdr-colors" id="stdColors" type="button" aria-label="الألوان" title="الألوان"><img src="/brand/sami-mark/icon-192.png" alt="" width="22" height="22" style="display:block;width:22px;height:22px;border-radius:50%"></button>
+<button class="stdhdr-btn" id="stdShare" type="button" aria-label="مشاركة" title="مشاركة">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
     </button>
     <button class="stdhdr-btn" id="stdInstall" type="button" aria-label="تثبيت التطبيق" title="تثبيت التطبيق">
@@ -440,7 +424,7 @@ html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!import
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card" href="https://shuyukh.pages.dev/" target="_blank" rel="noopener"><img class="ico" src="https://shuyukh.pages.dev/favicon.ico" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://shuyukh.pages.dev/" target="_blank" rel="noopener"><span class="ico av" style="background:#0f6b52" aria-hidden="true">ش</span>
         <span class="txt">
           <span class="name"><span class="ar">موسوعة الشيوخ</span><span class="en">Encyclopedia of Shuyukh</span></span>
           <span class="desc"><span class="ar">خطب ودروس وسلاسل علمية من القنوات الرسمية</span><span class="en">Sermons, lessons and series from official channels</span></span>
@@ -468,35 +452,35 @@ html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!import
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card" href="https://mashro3ak.pages.dev/" target="_blank" rel="noopener"><img class="ico" src="https://mashro3ak.pages.dev/favicon.ico" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://mashro3ak.pages.dev/" target="_blank" rel="noopener"><span class="ico av" style="background:#b45309" aria-hidden="true">م</span>
         <span class="txt">
           <span class="name"><span class="ar">مشروعك</span><span class="en">Mashroak</span></span>
           <span class="desc"><span class="ar">أفكار مشاريع جاهزة للتنفيذ بتكلفة واضحة</span><span class="en">Ready business ideas with clear costs</span></span>
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card" href="https://eshtaghal-min-elbait.pages.dev/" target="_blank" rel="noopener"><img class="ico" src="https://eshtaghal-min-elbait.pages.dev/icon-192.png" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://eshtaghal-min-elbait.pages.dev/" target="_blank" rel="noopener"><span class="ico av" style="background:#0f766e" aria-hidden="true">ا</span>
         <span class="txt">
           <span class="name"><span class="ar">اشتغل من البيت</span><span class="en">Work from home</span></span>
           <span class="desc"><span class="ar">فرص شغل حقيقية تتعمل من البيت</span><span class="en">Real jobs you can do from home</span></span>
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card" href="https://rawafed-dio.pages.dev/" target="_blank" rel="noopener"><img class="ico" src="https://rawafed-dio.pages.dev/favicon.ico" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://rawafed-dio.pages.dev/" target="_blank" rel="noopener"><span class="ico av" style="background:#14532d" aria-hidden="true">ر</span>
         <span class="txt">
           <span class="name"><span class="ar">روافد</span><span class="en">Rawafed</span></span>
           <span class="desc"><span class="ar">فرص عمل ومنح ودورات متحقَّق منها</span><span class="en">Checked jobs, scholarships and courses</span></span>
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card sub" href="https://rawafed-dio.pages.dev/store/" target="_blank" rel="noopener"><img class="ico" src="https://rawafed-dio.pages.dev/favicon.ico" width="36" height="36" alt="" loading="lazy" decoding="async">
+      <a class="card sub" href="https://rawafed-dio.pages.dev/store/" target="_blank" rel="noopener"><span class="ico av" style="background:#14532d;width:36px;height:36px;font-size:17px" aria-hidden="true">ر</span>
         <span class="txt">
           <span class="name"><span class="ar">متجر روافد</span><span class="en">Rawafed store</span><span class="subnote"><span class="ar">قسم جوه روافد</span><span class="en">A section inside Rawafed</span></span></span>
           <span class="desc"><span class="ar">كتب وأدوات وخدمات رقمية — قسم جوه روافد</span><span class="en">Books, tools and digital services — a section inside Rawafed</span></span>
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card" href="https://dalel-foras.blogspot.com/" target="_blank" rel="noopener"><img class="ico" src="https://dalel-foras.blogspot.com/favicon.ico" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://dalel-foras.blogspot.com/" target="_blank" rel="noopener"><span class="ico av" style="background:#d24726" aria-hidden="true">د</span>
         <span class="txt">
           <span class="name"><span class="ar">دليل الفرص العربي</span><span class="en">Arab Opportunities Guide</span></span>
           <span class="desc"><span class="ar">مدونة مقالات عن العمل والتعلّم</span><span class="en">A blog about work and learning</span></span>
@@ -548,14 +532,14 @@ html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!import
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card" href="https://www.facebook.com/share/18rUyPqYJm/" target="_blank" rel="noopener"><img class="ico" src="https://www.facebook.com/favicon.ico" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://www.facebook.com/share/18rUyPqYJm/" target="_blank" rel="noopener"><span class="ico av" style="background:#1877f2" aria-hidden="true">ف</span>
         <span class="txt">
           <span class="name"><span class="ar">فيسبوك</span><span class="en">Facebook</span></span>
           <span class="desc"><span class="ar">صفحتي — ريلز قرآن</span><span class="en">My page — Quran reels</span></span>
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card" href="https://www.facebook.com/waht.alm.rft.2026" target="_blank" rel="noopener"><img class="ico" src="https://www.facebook.com/favicon.ico" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://www.facebook.com/waht.alm.rft.2026" target="_blank" rel="noopener"><span class="ico av" style="background:#1877f2" aria-hidden="true">ف</span>
         <span class="txt">
           <span class="name"><span class="ar">واحة المعرفة</span><span class="en">Wahet Al-Maarefa</span></span>
           <span class="desc"><span class="ar">صفحة معرفية على فيسبوك</span><span class="en">A knowledge page on Facebook</span></span>
@@ -565,49 +549,49 @@ html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!import
     </section>
     <section class="sec">
       <h2><span class="ar">الحسابات</span><span class="en">Accounts</span></h2>
-      <a class="card" href="https://www.tiktok.com/@samisaleh26780" target="_blank" rel="noopener"><img class="ico" src="https://www.tiktok.com/favicon.ico" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://www.tiktok.com/@samisaleh26780" target="_blank" rel="noopener"><span class="ico av" style="background:#111827" aria-hidden="true">ت</span>
         <span class="txt">
           <span class="name"><span class="ar">تيك توك</span><span class="en">TikTok</span></span>
           <span class="desc t"><span class="ar">@samisaleh26780</span><span class="en">@samisaleh26780</span></span>
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card" href="https://www.instagram.com/sami.saleh8217" target="_blank" rel="noopener"><img class="ico" src="https://static.cdninstagram.com/rsrc.php/y4/r/QaBlI0OZiks.ico" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://www.instagram.com/sami.saleh8217" target="_blank" rel="noopener"><span class="ico av" style="background:#c13584" aria-hidden="true">إ</span>
         <span class="txt">
           <span class="name"><span class="ar">إنستجرام</span><span class="en">Instagram</span></span>
           <span class="desc t"><span class="ar">sami.saleh8217</span><span class="en">sami.saleh8217</span></span>
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card" href="https://www.threads.com/@sami.saleh8217" target="_blank" rel="noopener"><img class="ico" src="https://static.cdninstagram.com/rsrc.php/yP/r/0Qa-AOmHi0c.ico" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://www.threads.com/@sami.saleh8217" target="_blank" rel="noopener"><span class="ico av" style="background:#000000" aria-hidden="true">ث</span>
         <span class="txt">
           <span class="name"><span class="ar">ثريدز</span><span class="en">Threads</span></span>
           <span class="desc t"><span class="ar">@sami.saleh8217</span><span class="en">@sami.saleh8217</span></span>
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card" href="https://www.snapchat.com/add/samisaleh253444" target="_blank" rel="noopener"><img class="ico" src="https://www.snapchat.com/favicon.ico" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://www.snapchat.com/add/samisaleh253444" target="_blank" rel="noopener"><span class="ico av" style="background:#f5c518" aria-hidden="true">س</span>
         <span class="txt">
           <span class="name"><span class="ar">سناب شات</span><span class="en">Snapchat</span></span>
           <span class="desc t"><span class="ar">@samisaleh253444</span><span class="en">@samisaleh253444</span></span>
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card" href="https://www.pinterest.com/samisaleh875/" target="_blank" rel="noopener"><img class="ico" src="https://www.pinterest.com/favicon.ico" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://www.pinterest.com/samisaleh875/" target="_blank" rel="noopener"><span class="ico av" style="background:#b91c1c" aria-hidden="true">ب</span>
         <span class="txt">
           <span class="name"><span class="ar">بينترست</span><span class="en">Pinterest</span></span>
           <span class="desc"><span class="ar">صور وآيات من جنة القرءان</span><span class="en">Images and verses from Jannat Al-Quran</span></span>
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card" href="https://lichess.org/@/samisamisaleh" target="_blank" rel="noopener"><img class="ico" src="https://lichess.org/favicon.ico" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://lichess.org/@/samisamisaleh" target="_blank" rel="noopener"><span class="ico av" style="background:#3a3a3a" aria-hidden="true">ل</span>
         <span class="txt">
           <span class="name"><span class="ar">ليتشس</span><span class="en">Lichess</span></span>
           <span class="desc"><span class="ar">ملفي في الشطرنج</span><span class="en">My chess profile</span></span>
         </span>
         <span class="go"><span class="ar">افتح</span><span class="en">Open</span></span>
       </a>
-      <a class="card" href="https://www.linkedin.com/in/sami-saleh-278152454" target="_blank" rel="noopener"><img class="ico" src="https://www.linkedin.com/favicon.ico" width="44" height="44" alt="" loading="lazy" decoding="async">
+      <a class="card" href="https://www.linkedin.com/in/sami-saleh-278152454" target="_blank" rel="noopener"><span class="ico av" style="background:#0a66c2" aria-hidden="true">ن</span>
         <span class="txt">
           <span class="name"><span class="ar">لينكدإن</span><span class="en">LinkedIn</span></span>
           <span class="desc"><span class="ar">ملفي المهني</span><span class="en">My professional profile</span></span>
@@ -632,7 +616,7 @@ html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!import
 <!-- عدّاد المواقع المشترك -->
 <script src="https://sami-stats.samisaleh875.workers.dev/c.js?site=rawabti" async></script>
 <script src="/sami-footer.js?v=3" data-site="rawabti" data-apk="/d/5e24eb82c4df/app.apk" data-counter="rawabti" defer></script>
-<script defer src="sami-a11y.js?v=2.3"></script>
+<script defer src="sami-a11y.js?v=2.3" data-mount="stdTools"></script>
 <script>/* تعريب الهيدر المعياري للصفحة الإنجليزية — نصوص الهيدر بس، مفيش أي تغيير في الشكل */
 (function(){function loc(){ if(!document.body||document.body.className.indexOf('en')<0) return;
  var n=document.querySelector('.stdhdr-name'); if(n) n.textContent='Rawabti';
