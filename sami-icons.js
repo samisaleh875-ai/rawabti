@@ -5,6 +5,7 @@
 
   var ROOT = document.documentElement;
   var CSS = 'si', CLS = 'si-btn';
+  var EXTRA_CSS_UNUSED = '.si-colors-ico{width:26px!important;height:26px!important;max-width:26px!important;max-height:26px!important;object-fit:contain!important;display:block!important;border-radius:6px}';
   var P = {
     back:     'M15 5l-7 7 7 7',
     forward:  'M9 5l7 7-7 7',
@@ -57,6 +58,9 @@
     return out;
   }
   function themeIcon() {
+    /* قاعدة سامي (نهائية): أيقونة الألوان = ملفه هو، مش حرف ومش رسم من عندنا */
+    var SAMI_COLORS = 'https://samisaleh875-ai.github.io/brand/jannat-v1/colors-jannat-256.png';
+    return '<img class="' + CSS + ' si-site-ico si-colors-ico" src="' + SAMI_COLORS + '" alt="" width="26" height="26" decoding="async" style="width:26px!important;height:26px!important;min-width:26px!important;min-height:26px!important;max-width:26px!important;max-height:26px!important;aspect-ratio:1/1;border-radius:6px;object-fit:contain;display:block">';
     var _src = (function () {
       try {
         var m = document.querySelector('img[src*="/brand/"][src*="header.webp"]');
@@ -565,9 +569,14 @@
     var root = host.shadowRoot || host;
     var b = root.querySelector('button[aria-controls], button[aria-expanded]');
     if (!b) return;
+    /* ٢٠ ديسمبر: لو الزر أصلاً «Aa» نص من غير أطفال — سيبنا منه (opt-out طبيعي) */
+    if (b.childElementCount === 0 && (b.textContent || '').trim() === 'Aa') return;
+    if (b.getAttribute('data-a11y-native') === '1') return;
     var lab = b.getAttribute('aria-label') || '';
     /* ٢٠ ديسمبر: الأيقونة بقت «Aa» بدل رسمة الشخص — سامي طلب كده */
-    if ((b.textContent || '').trim() !== 'Aa' || b.querySelector('svg,img')) b.textContent = 'Aa';
+    /* 20 Dec: any child (site logo / svg / walking person) is removed; the trigger is text only */
+    try { while (b.firstChild) b.removeChild(b.firstChild); } catch (e) {}
+    if ((b.textContent || '').trim() !== 'Aa') b.textContent = 'Aa';
     b.style.font = '900 17px/1 system-ui,Tahoma,sans-serif';
     b.style.display = 'flex';
     b.style.alignItems = 'center';
@@ -591,10 +600,19 @@
       var head = g.querySelector('circle'); if (head) head.style.fill = 'currentColor';
     }
     b.classList.add('si-host');
-    b.style.background = 'transparent';
-    b.style.borderColor = 'transparent';
-    b.style.color = 'inherit';
     if (!b.getAttribute('title')) b.setAttribute('title', lab);
+    /* 20 Dec: keep it a readable chip - never transparent, never an icon */
+    try {
+      b.style.setProperty('background', 'var(--si-card,#fdf9ee)', 'important');
+      b.style.setProperty('color', 'var(--si-ink,#141414)', 'important');
+      b.style.setProperty('border', '2px solid var(--si-hd1,#123a34)', 'important');
+      b.style.setProperty('font', '900 17px/1 system-ui,Tahoma,sans-serif', 'important');
+      b.style.setProperty('display', 'flex', 'important');
+      b.style.setProperty('min-width', '42px', 'important');
+      b.style.setProperty('min-height', '42px', 'important');
+      b.style.setProperty('border-radius', '12px', 'important');
+      b.style.setProperty('letter-spacing', '-.5px', 'important');
+    } catch (e) {}
   }
 
   function run() {

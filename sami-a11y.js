@@ -17,7 +17,10 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     var sizes = [0.9, 1, 1.15, 1.3, 1.5, 1.75, 2];
     var english = !/^ar(?:-|$)/i.test(document.documentElement.lang || 'ar');
     var msg = english ? ['Text, contrast and colours', 'Smaller text', 'Larger text', 'High contrast', 'Reset', 'Close', 'Site colour', 'Dark mode', 'Light mode'] : ['حجم الخط والتباين والألوان', 'تصغير الخط', 'تكبير الخط', 'تباين عالي', 'رجوع للوضع الأصلي', 'إغلاق', 'لون الموقع', 'الوضع الليلي', 'الوضع الفاتح'];
-    var PALETTES = [['bronze', 'برونزي'], ['sky', 'سماوي'], ['gold', 'ذهبي'], ['emerald', 'زمردي']];
+    var PALETTES = [['bronze', 'برونزي'], ['gold', 'ذهبي'], ['emerald', 'زمردي'], ['sky', 'سماوي'],
+      ['sand', 'رملي'], ['olive', 'زيتوني'], ['rose', 'وردي'], ['amber', 'عنبري'],
+      ['turquoise', 'فيروزي'], ['navy', 'كحلي'], ['violet', 'بنفسجي'], ['charcoal', 'فحمي'],
+      ['night', 'ليلي']];
     var PDEF = 'bronze';
     var root = document.documentElement;
     var index = 1,
