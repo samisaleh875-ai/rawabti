@@ -17,7 +17,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     var sizes = [0.9, 1, 1.15, 1.3, 1.5, 1.75, 2];
     var english = !/^ar(?:-|$)/i.test(document.documentElement.lang || 'ar');
     var msg = english ? ['Text, contrast and colours', 'Smaller text', 'Larger text', 'High contrast', 'Reset', 'Close', 'Site colour', 'Dark mode', 'Light mode'] : ['حجم الخط والتباين والألوان', 'تصغير الخط', 'تكبير الخط', 'تباين عالي', 'رجوع للوضع الأصلي', 'إغلاق', 'لون الموقع', 'الوضع الليلي', 'الوضع الفاتح'];
-    var PALETTES = [['bronze', 'برونزي'], ['sky', 'سماوي'], ['gold', 'ذهبي'], ['emerald', 'زمردي']];
+    var PALETTES = [['bronze','برونزي'],['gold','ذهبي'],['emerald','زمردي'],['sky','سماوي'],['sand','رملي'],['olive','زيتوني'],['rose','وردي'],['amber','كهرماني'],['turquoise','فيروزي'],['navy','كحلي'],['violet','بنفسجي'],['charcoal','فحمي'],['night','ليلي']];
     var PDEF = 'bronze';
     var root = document.documentElement;
     var index = 1,
@@ -94,7 +94,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       } finally {
         _iterator2.f();
       }
-      var palettes = root.hasAttribute('data-jqt') || getComputedStyle(root).getPropertyValue('--t-bg1').trim() !== '';
+      var palettes = root.hasAttribute('data-jqt') || getComputedStyle(root).getPropertyValue('--t-bg1').trim() !== '' || !!document.querySelector('link[href*="sami-themes"], link[href*="themes"]');
       return {
         attr: attr,
         body: body,
@@ -142,7 +142,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     var shadow = host.attachShadow({
       mode: 'open'
     });
-    shadow.innerHTML = "<style>\n      :host{all:initial;display:block;position:fixed;inset-block-end:var(--sami-a11y-bottom,max(12px,env(safe-area-inset-bottom)));inset-block-start:auto;inset-inline-end:var(--sami-a11y-edge,12px);z-index:2147483000;color-scheme:light;font:16px/1.4 system-ui,sans-serif;direction:".concat(english ? 'ltr' : 'rtl', "}\n      :host([data-side=\"start\"]){inset-inline-start:var(--sami-a11y-edge,12px);inset-inline-end:auto}:host([data-side=\"start\"]) section{inset-inline-start:0;inset-inline-end:auto}:host([data-mounted]) section{inset-block-start:calc(100% + 6px)!important;inset-block-end:auto!important}\n      button{font:inherit;box-sizing:border-box;min-inline-size:44px;min-block-size:44px;padding:7px 11px;color:#fff;background:#123a34;border:2px solid #fff;border-radius:9px;cursor:pointer}button:focus-visible{outline:3px solid #0759c4;outline-offset:2px}button:disabled{opacity:.65;cursor:default}\n      #toggle{font-weight:800;font-size:23px;box-shadow:0 1px 5px #0005}section{box-sizing:border-box;position:absolute;inset-inline-end:0;inset-block-end:calc(100% + 6px);inset-block-start:auto;inline-size:min(280px,calc(100vw - 28px));max-block-size:calc(100dvh - 82px);overflow:auto;padding:12px;background:#fff;color:#121212;border:2px solid #123a34;border-radius:10px;box-shadow:0 3px 14px #0005}section[hidden]{display:none}section button{margin-block:3px}output{display:inline-block;min-inline-size:64px;text-align:center;font-weight:bold}\n      #high,#reset,#close,#dark{display:block;inline-size:100%}#high[aria-pressed=\"true\"]{background:#000;color:#ffed59;border-color:#ffed59}\n      .grp{margin-block-start:10px;padding-block-start:8px;border-block-start:1px solid #d7d7d7}.grp[hidden]{display:none}.grp>strong{display:block;margin-block-end:6px}\n      #pals{display:grid;grid-template-columns:1fr 1fr;gap:6px}#pals button{margin:0;min-block-size:42px;font-size:14px}\n      #pals button[aria-pressed=\"true\"]{background:#000;color:#ffed59;border-color:#000}\n      #dark[aria-pressed=\"true\"]{background:#000;color:#ffed59;border-color:#000}\n    </style><button type=\"button\" id=\"toggle\" aria-label=\"").concat(msg[0], "\" aria-expanded=\"false\" aria-controls=\"tools\">\u0623</button><section id=\"tools\" hidden aria-label=\"").concat(msg[0], "\"><strong>").concat(msg[0], "</strong><div><button type=\"button\" id=\"minus\" aria-label=\"").concat(msg[1], "\">\u2212</button><output aria-live=\"polite\"></output><button type=\"button\" id=\"plus\" aria-label=\"").concat(msg[2], "\">+</button></div><button type=\"button\" id=\"high\" aria-pressed=\"false\">").concat(msg[3], "</button><div class=\"grp\" id=\"palwrap\" hidden><strong>").concat(msg[6], "</strong><div id=\"pals\"></div></div><div class=\"grp\" id=\"darkwrap\" hidden><button type=\"button\" id=\"dark\" aria-pressed=\"false\">").concat(msg[7], "</button></div><button type=\"button\" id=\"reset\">").concat(msg[4], "</button><button type=\"button\" id=\"close\">").concat(msg[5], "</button></section>");
+    shadow.innerHTML = "<style>\n      :host{all:initial;display:block;position:fixed;inset-block-end:var(--sami-a11y-bottom,max(12px,env(safe-area-inset-bottom)));inset-block-start:auto;inset-inline-end:var(--sami-a11y-edge,12px);z-index:2147483000;color:var(--si-ink,#121212);color-scheme:light;font:16px/1.4 system-ui,sans-serif;direction:".concat(english ? 'ltr' : 'rtl', "}\n      :host([data-side=\"start\"]){inset-inline-start:var(--sami-a11y-edge,12px);inset-inline-end:auto}:host([data-side=\"start\"]) section{inset-inline-start:0;inset-inline-end:auto}:host([data-mounted]) section{inset-block-start:calc(100% + 6px)!important;inset-block-end:auto!important}\n      button{font:inherit;box-sizing:border-box;min-inline-size:44px;min-block-size:44px;padding:7px 11px;color:var(--si-card,#fff);background:var(--si-hd1,#123a34);border:2px solid var(--si-line,#fff);border-radius:9px;cursor:pointer}#toggle{font:900 17px/1 system-ui,Tahoma,sans-serif!important;color:var(--si-ink,#123a34)!important;background:var(--si-card,#fff)!important;border:2px solid var(--si-hd1,#123a34)!important;min-inline-size:44px;min-block-size:44px;border-radius:12px}button:focus-visible{outline:3px solid #0759c4;outline-offset:2px}button:disabled{opacity:.65;cursor:default}\n      #toggle{font-weight:800;font-size:23px;box-shadow:0 1px 5px #0005}section{box-sizing:border-box;position:absolute;inset-inline-end:0;inset-block-end:calc(100% + 6px);inset-block-start:auto;inline-size:min(280px,calc(100vw - 28px));max-block-size:calc(100dvh - 82px);overflow:auto;padding:12px;background:var(--si-card,#fff);color:var(--si-ink,#121212);border:2px solid var(--si-hd1,#123a34);border-radius:10px;box-shadow:0 3px 14px #0005}section[hidden]{display:none}section button{margin-block:3px}output{display:inline-block;min-inline-size:64px;text-align:center;font-weight:bold}\n      #high,#reset,#close,#dark{display:block;inline-size:100%}#high[aria-pressed=\"true\"]{background:#000;color:#ffed59;border-color:#ffed59}\n      .grp{margin-block-start:10px;padding-block-start:8px;border-block-start:1px solid var(--si-line,#d7d7d7)}.grp[hidden]{display:none}.grp>strong{display:block;margin-block-end:6px}\n      #pals{display:grid;grid-template-columns:1fr 1fr;gap:6px}#pals button{margin:0;min-block-size:42px;font-size:14px}\n      #pals button[aria-pressed=\"true\"]{background:#000;color:#ffed59;border-color:#000}\n      #dark[aria-pressed=\"true\"]{background:#000;color:#ffed59;border-color:#000}\n    </style><button type=\"button\" id=\"toggle\" aria-label=\"").concat(msg[0], "\" aria-expanded=\"false\" aria-controls=\"tools\">Aa</button><section id=\"tools\" hidden aria-label=\"").concat(msg[0], "\"><strong>").concat(msg[0], "</strong><div><button type=\"button\" id=\"minus\" aria-label=\"").concat(msg[1], "\">\u2212</button><output aria-live=\"polite\"></output><button type=\"button\" id=\"plus\" aria-label=\"").concat(msg[2], "\">+</button></div><button type=\"button\" id=\"high\" aria-pressed=\"false\">").concat(msg[3], "</button><div class=\"grp\" id=\"palwrap\" hidden><strong>").concat(msg[6], "</strong><div id=\"pals\"></div></div><div class=\"grp\" id=\"darkwrap\" hidden><button type=\"button\" id=\"dark\" aria-pressed=\"false\">").concat(msg[7], "</button></div><button type=\"button\" id=\"reset\">").concat(msg[4], "</button><button type=\"button\" id=\"close\">").concat(msg[5], "</button></section>");
     var q = function q(s) {
       return shadow.querySelector(s);
     };
@@ -322,6 +322,28 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
     function show(open) {
       var focus = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
+      /* 20 Dec: panel must stay on screen - if the toggle sits in the top half, open downward */
+      try {
+        var hostEl = shadow.host;
+        var sec = q('section');
+        var tr = q('#toggle').getBoundingClientRect();
+        var vh = window.innerHeight || 800;
+        var below = vh - (tr.top + tr.height) - 12;
+        var above = tr.top - 12;
+        var useDown = below >= 260 || below >= above;
+        if (useDown) hostEl.setAttribute('data-mounted', '');
+        else if (hostEl.hasAttribute('data-mounted')) hostEl.removeAttribute('data-mounted');
+        /* anchor the panel to the viewport so it is never clipped */
+        sec.style.setProperty('position', 'fixed', 'important');
+        sec.style.setProperty('inset-inline-end', '12px', 'important');
+        sec.style.setProperty('inset-inline-start', 'auto', 'important');
+        sec.style.setProperty('inset-block-start', 'auto', 'important');
+        sec.style.setProperty('inset-block-end', '12px', 'important');
+        sec.style.setProperty('max-block-size', Math.max(180, vh - 24) + 'px', 'important');
+        sec.style.setProperty('max-height', Math.max(180, vh - 24) + 'px', 'important');
+        sec.style.setProperty('overflow', 'auto', 'important');
+        sec.style.setProperty('z-index', '2147483001', 'important');
+      } catch (e) {}
       q('section').hidden = !open;
       q('#toggle').setAttribute('aria-expanded', String(open));
       if (focus) (open ? q('#minus').disabled ? q('#plus') : q('#minus') : q('#toggle')).focus();
