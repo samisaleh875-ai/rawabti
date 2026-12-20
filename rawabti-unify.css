@@ -1,0 +1,23 @@
+/* روابطي — توحيد مع سند: هيدر عمود واحد مع المحتوى، أيقونات جوّه الهيدر، صفر عناصر عائمة */
+html .wrap{position:relative}
+html header{padding:0 0 10px}
+html .header-in{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;width:100%}
+html .header-in .hdr-txt{flex:1 1 auto;min-width:0}
+html .header-in h1{margin:0 0 4px}
+html .header-in .sub{max-width:100%}
+html .header-in>.sami-headbar{margin:0;flex:0 0 auto}
+/* ممنوع أي عنصر عائم فوق المحتوى */
+html #samiDlBtn,html .sd-fab,html #lang{display:none!important}
+html .sami-headbar:not(.inline){position:static!important;inset:auto!important}
+html sami-a11y{display:none!important}
+/* جولة ٢: العنوان والوصف جوّه الحد بنفس مسافة المحتوى + شيل شريط الأسهم العايم */
+html .header-in{padding-inline:14px}
+html .sami-nav{display:none!important}
+/* تباين الوصف على شريط الهيدر — أبيض من لوحة سامي */
+html .hd-band .header-in .sub{color:#3c4a43!important;font-size:17px!important;line-height:1.75!important}
+/* لما يتفعّل لون من الألوان الأربعة الهيدر بيبقى غامق، فالوصف يرجع فاتح */
+html[data-jqt] .hd-band .header-in .sub{color:rgba(255,255,255,.92)!important}
+/* صفحات .html القديمة: شيل أي زر عايم */
+html .sd-fab,html .sd-panel{display:none!important}
+/* شيل الـ84px اللي sami-footer.js بيحجزها للشريط القديم */
+html body{padding-bottom:18px!important}
