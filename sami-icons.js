@@ -23,9 +23,8 @@
 
   function svg(name, extra) {
     if (name === 'a11y') return '<svg class="' + CSS + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
-      '<circle cx="12" cy="5.9" r="2.2" fill="currentColor" stroke="none"/>' +
-      '<path d="M12 9.2v5.4"/><path d="M7.4 11c3 1.2 6.2 1.2 9.2 0"/>' +
-      '<path d="M12 14.6 9.4 20.4"/><path d="M12 14.6 14.6 20.4"/></svg>';
+      '<text x="12" y="16.8" text-anchor="middle" font-size="12.5" font-weight="800" ' +
+      'font-family="system-ui,Tahoma,Arial,sans-serif" style="fill:currentColor;stroke:none">Aa</text></svg>';
     var d = P[name] || '';
     var body = '<path d="' + d + '"/>';
     if (KNOBS[name]) body += KNOBS[name].map(function (c) {
