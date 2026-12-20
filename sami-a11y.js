@@ -17,7 +17,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     var sizes = [0.9, 1, 1.15, 1.3, 1.5, 1.75, 2];
     var english = !/^ar(?:-|$)/i.test(document.documentElement.lang || 'ar');
     var msg = english ? ['Text, contrast and colours', 'Smaller text', 'Larger text', 'High contrast', 'Reset', 'Close', 'Site colour', 'Dark mode', 'Light mode'] : ['حجم الخط والتباين والألوان', 'تصغير الخط', 'تكبير الخط', 'تباين عالي', 'رجوع للوضع الأصلي', 'إغلاق', 'لون الموقع', 'الوضع الليلي', 'الوضع الفاتح'];
-    var PALETTES = [['bronze','برونزي'],['gold','ذهبي'],['emerald','زمردي'],['sky','سماوي'],['sand','رملي'],['olive','زيتوني'],['rose','وردي'],['amber','كهرماني'],['turquoise','فيروزي'],['navy','كحلي'],['violet','بنفسجي'],['charcoal','فحمي'],['night','ليلي']];
+    var PALETTES = [['bronze', 'برونزي'], ['sky', 'سماوي'], ['gold', 'ذهبي'], ['emerald', 'زمردي']];
     var PDEF = 'bronze';
     var root = document.documentElement;
     var index = 1,
@@ -94,7 +94,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       } finally {
         _iterator2.f();
       }
-      var palettes = root.hasAttribute('data-jqt') || getComputedStyle(root).getPropertyValue('--t-bg1').trim() !== '' || !!document.querySelector('link[href*="sami-themes"], link[href*="themes"]');
+      var palettes = root.hasAttribute('data-jqt') || getComputedStyle(root).getPropertyValue('--t-bg1').trim() !== '';
       return {
         attr: attr,
         body: body,
@@ -155,7 +155,18 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       host.style.inset = 'auto';
       host.setAttribute('data-mounted', '');
       mount.append(host);
-    } else document.body.append(host);
+    } else {
+      document.body.append(host);
+      /* v2.5: تثبيت inline — مواقع عندها CSS بيلغي :host{position:fixed} */
+      host.style.setProperty('position', 'fixed', 'important');
+      host.style.setProperty('inset-block-end', 'max(12px, env(safe-area-inset-bottom))', 'important');
+      host.style.setProperty('inset-block-start', 'auto', 'important');
+      if (host.getAttribute('data-side') === 'start') host.style.setProperty('inset-inline-start', 'var(--sami-a11y-edge, 12px)', 'important');
+      else host.style.setProperty('inset-inline-end', 'var(--sami-a11y-edge, 12px)', 'important');
+      host.style.setProperty('height', 'auto', 'important');
+      host.style.setProperty('width', 'auto', 'important');
+      host.style.setProperty('z-index', '2147483000', 'important');
+    }
     // v2.4: keep the floating button clear of any other fixed/sticky UI (site header, install button…)
     // by pushing it down in 12px steps until nothing overlaps it.
     function avoidOverlap() {
@@ -322,28 +333,6 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
     function show(open) {
       var focus = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
-      /* 20 Dec: panel must stay on screen - if the toggle sits in the top half, open downward */
-      try {
-        var hostEl = shadow.host;
-        var sec = q('section');
-        var tr = q('#toggle').getBoundingClientRect();
-        var vh = window.innerHeight || 800;
-        var below = vh - (tr.top + tr.height) - 12;
-        var above = tr.top - 12;
-        var useDown = below >= 260 || below >= above;
-        if (useDown) hostEl.setAttribute('data-mounted', '');
-        else if (hostEl.hasAttribute('data-mounted')) hostEl.removeAttribute('data-mounted');
-        /* anchor the panel to the viewport so it is never clipped */
-        sec.style.setProperty('position', 'fixed', 'important');
-        sec.style.setProperty('inset-inline-end', '12px', 'important');
-        sec.style.setProperty('inset-inline-start', 'auto', 'important');
-        sec.style.setProperty('inset-block-start', 'auto', 'important');
-        sec.style.setProperty('inset-block-end', '12px', 'important');
-        sec.style.setProperty('max-block-size', Math.max(180, vh - 24) + 'px', 'important');
-        sec.style.setProperty('max-height', Math.max(180, vh - 24) + 'px', 'important');
-        sec.style.setProperty('overflow', 'auto', 'important');
-        sec.style.setProperty('z-index', '2147483001', 'important');
-      } catch (e) {}
       q('section').hidden = !open;
       q('#toggle').setAttribute('aria-expanded', String(open));
       if (focus) (open ? q('#minus').disabled ? q('#plus') : q('#minus') : q('#toggle')).focus();
