@@ -1,0 +1,60 @@
+{
+  "id": "rawabti",
+  "name_ar": "روابطي",
+  "url": "https://rawabti.pages.dev",
+  "repo": "samisaleh875-ai/rawabti",
+  "platform": "cloudflare-pages",
+  "platform_project": "rawabti",
+  "branch": "main",
+  "deploy_root": ".",
+  "require": {
+    "core": [
+      "index.html",
+      "404.html",
+      "robots.txt",
+      "sitemap.xml"
+    ],
+    "dirs": [
+      "brand"
+    ],
+    "functions": false
+  },
+  "pages": [
+    "/",
+    "/en/",
+    "/en/privacy/",
+    "/en/terms/"
+  ],
+  "api": [],
+  "widths": [
+    360,
+    1440
+  ],
+  "max_requests": 300,
+  "approved": {
+    "version": "62e33537-7519-432a-995d-0872a1f97f1d",
+    "commit": "d63b5e61190045fea0d2659c4389f7a3ef77843a",
+    "tree_hash": "ecef76fd43726a62fc00074ca5be0a2c16a95b3f6b5ce73fd5063f409a3dfafc",
+    "files": 74,
+    "approved_at": "2026-12-21T15:32:08Z",
+    "snapshot": "/workspace/fix/rawabti/.deploy/approved/d63b5e611900/rawabti-d63b5e611900.tar.gz",
+    "deployment_id": "62e33537-7519-432a-995d-0872a1f97f1d",
+    "approved_by": "deploy.mjs"
+  },
+  "last_deploy": {
+    "at": "2026-12-21T15:32:08Z",
+    "by": "deploy.mjs",
+    "result": "success",
+    "deployment_id": "62e33537-7519-432a-995d-0872a1f97f1d",
+    "short_id": "62e33537",
+    "tree_hash": "ecef76fd43726a62fc00074ca5be0a2c16a95b3f6b5ce73fd5063f409a3dfafc",
+    "files": 74
+  },
+  "last_check": {
+    "at": "2026-12-21T15:32:08Z",
+    "result": "pass",
+    "failures": 0,
+    "report": "/workspace/fix/rawabti/.deploy/reports/verify-2026-12-21T15-31-40.json",
+    "seconds_after_deploy": 20
+  }
+}
