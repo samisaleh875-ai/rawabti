@@ -1,0 +1,66 @@
+{
+  "gate": "deploy-gate",
+  "version": 1,
+  "project": "rawabti",
+  "ran_at": "2026-12-21T19:23:09Z",
+  "root": "/workspace/fix/rawabti",
+  "checks": [
+    {
+      "check": "core-files",
+      "result": "PASS",
+      "detail": "كل الملفات الأساسية موجودة (4)"
+    },
+    {
+      "check": "required-dirs",
+      "result": "PASS",
+      "detail": "المجلدات الأساسية موجودة (brand)"
+    },
+    {
+      "check": "approved-completeness",
+      "result": "PASS",
+      "detail": "الشجرة مطابقة للمعتمدة في الوجود (79 ملف)"
+    },
+    {
+      "check": "js-syntax",
+      "result": "PASS",
+      "detail": "صفر أخطاء صياغة (11 ملف JS)"
+    },
+    {
+      "check": "html-refs",
+      "result": "PASS",
+      "detail": "كل المراجع المحلية موجودة (225 مرجع في 12 صفحة)"
+    },
+    {
+      "check": "secrets",
+      "result": "PASS",
+      "detail": "مفيش أسرار في الشجرة"
+    },
+    {
+      "check": "corrupt-files",
+      "result": "PASS",
+      "detail": "مفيش ملفات تالفة"
+    },
+    {
+      "check": "forbidden-files",
+      "result": "PASS",
+      "detail": "مفيش ملفات ممنوعة"
+    },
+    {
+      "check": "sanity",
+      "result": "PASS",
+      "detail": "index.html 47098 بايت · 79 ملف"
+    }
+  ],
+  "failures": [],
+  "warnings": [],
+  "stats": {
+    "files": 79,
+    "approved_files": 79,
+    "missing_vs_approved": 0,
+    "html_files": 12,
+    "refs_checked": 225
+  },
+  "tree_hash": "63d4257d01df4f85184d76090a16e93e84a2e9ded4c2227aee8c1af93885bfd5",
+  "result": "PASS",
+  "finished_at": "2026-12-21T19:23:09Z"
+}
