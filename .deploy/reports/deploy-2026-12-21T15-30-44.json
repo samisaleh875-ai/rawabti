@@ -1,0 +1,47 @@
+{
+  "project": "rawabti",
+  "root": "/workspace/fix/rawabti",
+  "started_at": "2026-12-21T15:30:44Z",
+  "steps": [
+    {
+      "name": "gate",
+      "at": "2026-12-21T15:30:44Z",
+      "code": 0,
+      "report": "/workspace/fix/rawabti/.deploy/reports/gate-2026-12-21T15-30-44.json"
+    },
+    {
+      "name": "previous",
+      "at": "2026-12-21T15:30:44Z",
+      "deployment": "b8b26457"
+    },
+    {
+      "name": "deploy",
+      "at": "2026-12-21T15:30:53Z",
+      "deployment_id": "1c1c92d5-14a5-479c-80d3-81a504f2867a",
+      "url": "https://1c1c92d5.rawabti.pages.dev",
+      "short_id": "1c1c92d5"
+    },
+    {
+      "name": "ready",
+      "at": "2026-12-21T15:30:53Z",
+      "ready": true,
+      "waited_s": 0
+    },
+    {
+      "name": "verify",
+      "at": "2026-12-21T15:31:12Z",
+      "code": 1,
+      "report": "/workspace/fix/rawabti/.deploy/reports/verify-2026-12-21T15-30-44.json"
+    }
+  ],
+  "result": "ROLLED_BACK_STILL_FAILING",
+  "rollback": {
+    "to": "b8b26457",
+    "at": "2026-12-21T15:31:31Z",
+    "seconds_after_deploy": 20,
+    "verify_after": "fail",
+    "report": "/workspace/fix/rawabti/.deploy/reports/verify-after-rollback-2026-12-21T15-30-44.json"
+  },
+  "finished_at": "2026-12-21T15:31:31Z",
+  "seconds": 48
+}
