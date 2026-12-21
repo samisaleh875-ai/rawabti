@@ -1,8 +1,8 @@
 {
   "project": "rawabti",
-  "version": "434b9f3a0189",
-  "commit": "434b9f3a0189cf4dc1e7531bb01bed76d19302bd",
-  "tree_hash": "6af1be47492f9ed1c22b3644f546d44c6248b4402fb3520e1caf33884be2b4b8",
+  "version": "d37103548a4d",
+  "commit": "d37103548a4dd1d831a1c5c5ad06e5d570a9d9f8",
+  "tree_hash": "cb70599ad67922b82dd98566d1674a1e4fcd22f692cebe94ba4e5dc6756db01e",
   "files": [
     "404.html",
     "brand/cards/bawsala.png",
@@ -67,12 +67,16 @@
     "robots.txt",
     "sami-a11y.js",
     "sami-actions.js",
+    "sami-color-icon.css",
+    "sami-color-icon.js",
     "sami-colors.js",
     "sami-dock.js",
     "sami-footer.js",
     "sami-header.js",
     "sami-icons.css",
     "sami-icons.js",
+    "sami-theme-adapter.css",
+    "sami-theme-apply.js",
     "sami-themes.css",
     "sami-ui.css",
     "sami-ui.js",
@@ -81,7 +85,7 @@
     "terms.html",
     "terms/index.html"
   ],
-  "approved_at": "2026-12-21T18:18:11Z",
+  "approved_at": "2026-12-21T19:24:34Z",
   "approved_by": "approve.mjs",
-  "snapshot": "/workspace/fix/rawabti/.deploy/approved/434b9f3a0189/rawabti-434b9f3a0189.tar.gz"
+  "snapshot": "/workspace/fix/rawabti/.deploy/approved/d37103548a4d/rawabti-d37103548a4d.tar.gz"
 }
