@@ -32,29 +32,29 @@
   ],
   "max_requests": 300,
   "approved": {
-    "version": "15abbf4c-e82d-4fc2-ab45-a2ba42f87c92",
-    "commit": "8b1ed42ebeca66a97ceb92c3e010b9f2df9d0a19",
-    "tree_hash": "8389a283b06bf328c30575dbb9f231584c3e00adf9c72b7f42bb2409bd519ba0",
+    "version": "0196ae0d-c498-4281-88ee-76dbd3577347",
+    "commit": "3370e60fc9e3f6442412df9a3cc410552d269d77",
+    "tree_hash": "ef73557098427a9efc2d6dbf309fa1000740588aa25279ebddd01770cd3dc3fa",
     "files": 76,
-    "approved_at": "2026-12-21T17:28:12Z",
-    "snapshot": "/workspace/fix/rawabti/.deploy/approved/8b1ed42ebeca/rawabti-8b1ed42ebeca.tar.gz",
-    "deployment_id": "15abbf4c-e82d-4fc2-ab45-a2ba42f87c92",
+    "approved_at": "2026-12-21T17:44:15Z",
+    "snapshot": "/workspace/fix/rawabti/.deploy/approved/3370e60fc9e3/rawabti-3370e60fc9e3.tar.gz",
+    "deployment_id": "0196ae0d-c498-4281-88ee-76dbd3577347",
     "approved_by": "deploy.mjs"
   },
   "last_deploy": {
-    "at": "2026-12-21T17:28:12Z",
+    "at": "2026-12-21T17:44:15Z",
     "by": "deploy.mjs",
     "result": "success",
-    "deployment_id": "15abbf4c-e82d-4fc2-ab45-a2ba42f87c92",
-    "short_id": "15abbf4c",
-    "tree_hash": "8389a283b06bf328c30575dbb9f231584c3e00adf9c72b7f42bb2409bd519ba0",
+    "deployment_id": "0196ae0d-c498-4281-88ee-76dbd3577347",
+    "short_id": "0196ae0d",
+    "tree_hash": "ef73557098427a9efc2d6dbf309fa1000740588aa25279ebddd01770cd3dc3fa",
     "files": 76
   },
   "last_check": {
-    "at": "2026-12-21T17:28:12Z",
+    "at": "2026-12-21T17:44:15Z",
     "result": "pass",
     "failures": 0,
-    "report": "/workspace/fix/rawabti/.deploy/reports/verify-2026-12-21T17-27-42.json",
-    "seconds_after_deploy": 22
+    "report": "/workspace/fix/rawabti/.deploy/reports/verify-2026-12-21T17-43-43.json",
+    "seconds_after_deploy": 25
   }
 }
