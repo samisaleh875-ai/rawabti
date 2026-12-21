@@ -1,8 +1,8 @@
 {
   "project": "rawabti",
-  "version": "bd5e90882f90",
-  "commit": "bd5e90882f9057e613f84f6a682cefe8cdbe8cd0",
-  "tree_hash": "bbfa68e8d57b4ab04af27a2e936b4fe2cc9751f5b5d4caa2dc0db28991be46b8",
+  "version": "07d82fb53086",
+  "commit": "07d82fb5308640fc78025c41909e0ed31608d7e0",
+  "tree_hash": "d9c40bb700d3956cb033a684b4204fc11c536cec2ed0db6aa168d3b41f3e7dba",
   "files": [
     "404.html",
     "brand/cards/bawsala.png",
@@ -81,7 +81,7 @@
     "terms.html",
     "terms/index.html"
   ],
-  "approved_at": "2026-12-21T18:14:29Z",
+  "approved_at": "2026-12-21T18:16:55Z",
   "approved_by": "approve.mjs",
-  "snapshot": "/workspace/fix/rawabti/.deploy/approved/bd5e90882f90/rawabti-bd5e90882f90.tar.gz"
+  "snapshot": "/workspace/fix/rawabti/.deploy/approved/07d82fb53086/rawabti-07d82fb53086.tar.gz"
 }
