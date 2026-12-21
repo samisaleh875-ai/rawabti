@@ -17,7 +17,8 @@
       fav.setAttribute('aria-pressed', on ? 'true' : 'false');
       fav.setAttribute('aria-label', on ? 'إزالة من المفضلة' : 'أضف للمفضلة');
       fav.setAttribute('title', on ? 'إزالة من المفضلة' : 'أضف للمفضلة');
-      fav.textContent = on ? 'في المفضلة ✓' : 'أضف للمفضلة';
+      var lbl = fav.querySelector('span');
+      if (lbl) { lbl.textContent = on ? 'في المفضلة ✓' : 'أضف للمفضلة'; }
     };
     fav.addEventListener('click', function () {
       try { if (isOn()) { localStorage.removeItem(KEY); } else { localStorage.setItem(KEY, '1'); } } catch (e) {}
