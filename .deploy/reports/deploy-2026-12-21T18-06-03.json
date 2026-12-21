@@ -1,0 +1,44 @@
+{
+  "project": "rawabti",
+  "root": "/workspace/fix/rawabti",
+  "started_at": "2026-12-21T18:06:03Z",
+  "steps": [
+    {
+      "name": "gate",
+      "at": "2026-12-21T18:06:04Z",
+      "code": 0,
+      "report": "/workspace/fix/rawabti/.deploy/reports/gate-2026-12-21T18-06-03.json"
+    },
+    {
+      "name": "previous",
+      "at": "2026-12-21T18:06:04Z",
+      "deployment": "0196ae0d"
+    },
+    {
+      "name": "deploy",
+      "at": "2026-12-21T18:06:13Z",
+      "deployment_id": "dcb5a97d-35f2-4d2e-89d8-fa7836dec788",
+      "url": "https://dcb5a97d.rawabti.pages.dev",
+      "short_id": "dcb5a97d"
+    },
+    {
+      "name": "ready",
+      "at": "2026-12-21T18:06:13Z",
+      "ready": true,
+      "waited_s": 0
+    },
+    {
+      "name": "verify",
+      "at": "2026-12-21T18:06:37Z",
+      "code": 0,
+      "report": "/workspace/fix/rawabti/.deploy/reports/verify-2026-12-21T18-06-03.json"
+    }
+  ],
+  "result": "DEPLOYED",
+  "deployment_id": "dcb5a97d-35f2-4d2e-89d8-fa7836dec788",
+  "tree_hash": "ae4b76dd56d2c0d3e0316d3dbe15201929b1602caa1f9ffbabd9087fb74e929e",
+  "files": 76,
+  "finished_at": "2026-12-21T18:06:37Z",
+  "seconds": 33,
+  "verify_seconds_after_deploy": 24
+}
