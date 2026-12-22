@@ -6,10 +6,26 @@
   function get(){ try{ return localStorage.getItem("sami:theme") || "sky"; }catch(e){ return "sky"; } }
   function set(t){ try{ localStorage.setItem("sami:theme", t); }catch(e){} }
 
+
+  function matchSibling(btn){
+    try{
+      var hdr = btn.closest('header') || btn.parentNode;
+      if(!hdr) return;
+      var cands = hdr.querySelectorAll('a svg, button svg, a i, button i');
+      for(var i=0;i<cands.length;i++){
+        var el = cands[i].closest ? cands[i].closest('a,button') : cands[i].parentNode;
+        if(!el || el === btn || el.classList.contains('sc-btn')) continue;
+        var c = getComputedStyle(el).color;
+        if(c && c !== 'rgba(0, 0, 0, 0)' && c !== 'transparent'){ btn.style.color = c; return; }
+      }
+    }catch(e){}
+  }
+
   function build(wrap){
     var btn = wrap.querySelector(".sc-btn");
     if (btn.dataset.built) { sync(wrap); return; }
-    btn.innerHTML = '<span class="sc-wheel"></span>';
+    matchSibling(btn);
+    btn.innerHTML = '<span class="sc-wheel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.1"/><path d="M12 2.9a9.1 9.1 0 0 1 0 18.2z" fill="currentColor" stroke="none"/></svg></span>';
     var menu = document.createElement("div");
     menu.className = "sc-menu"; menu.hidden = true;
     var grid = document.createElement("div"); grid.className = "sc-grid";

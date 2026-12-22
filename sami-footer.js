@@ -79,7 +79,7 @@
       else if (cntEl) { take(cntEl); cntHost.appendChild(cntEl); }
       else if (CFG.counter) {
         var cs = document.createElement('script');
-        cs.src = 'https://sami-stats.samisaleh875.workers.dev/c.js?site=' + encodeURIComponent(CFG.counter);
+        cs.src = '/c.js?site=' + encodeURIComponent(CFG.counter);
         cntHost.appendChild(cs);
       } else { cntHost.style.display = 'none'; }
 

@@ -82,15 +82,15 @@ html[data-theme]{
 .sc-btn:focus-visible{outline:2px solid var(--sc-ink);outline-offset:3px}
 .sc-wrap[data-open="1"] .sc-btn{border-color:var(--sc-ink);box-shadow:0 0 0 1px var(--sc-ink)}
 
+.sc-btn{color:inherit}
 .sc-wheel{
   width:24px;height:24px;border-radius:50%;display:block;position:relative;
-  background:conic-gradient(#e05c5c, #e08a3c, #d9b62e, #8fbf3a, #3fbf6a, #2fb6a6, #3aa7d9, #4a7ee0, #7a63d9, #a45fd9, #d95fa8, #d95f6a);
-  filter:saturate(1.05);
-  box-shadow:inset 0 0 0 1px rgba(0,0,0,.16), 0 0 0 2px var(--sc-surface);
+  box-sizing:border-box;
+  border:1.7px solid currentColor;
+  background:linear-gradient(90deg, currentColor 0 50%, transparent 50% 100%);
+  filter:none; box-shadow:none;
 }
-.sc-wheel::after{content:"";position:absolute;inset:7px;border-radius:50%;
-  background:var(--sc-panel);box-shadow:inset 0 0 0 1px var(--sc-hair)}
-
+.sc-wheel svg{display:none}
 .sc-menu{
   position:absolute;top:52px;inset-inline-start:0;z-index:80;width:236px;
   background:var(--sc-panel);color:var(--sc-ink);border:1px solid var(--sc-line);
