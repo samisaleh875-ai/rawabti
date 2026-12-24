@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rawabti.pages.dev/sitemap.xml
+Sitemap: https://samisaleh875-ai.github.io/rawabti/sitemap.xml
