@@ -17,15 +17,20 @@ jobs:
       - name: ملخّص في الصفحة
         if: always()
         run: |
-          echo "### نتيجة بوابة الجودة" >> $GITHUB_STEP_SUMMARY
-          python3 - <<'PY' >> $GITHUB_STEP_SUMMARY
-import json
-try:
-    d=json.load(open("sitecheck.json"))
-except Exception:
-    print("مفيش تقرير"); raise SystemExit
-for r in d:
-    print(f"- **{r['site']}**: مشاكل {len(r['problems'])} · تحذيرات {len(r['warnings'])}")
-    for p in r["problems"]: print(f"  - ✗ {p}")
-    for w in r["warnings"]: print(f"  - ! {w}")
-PY
+          {
+            echo "### نتيجة بوابة الجودة"
+            python3 -c "
+          import json
+          try:
+              d = json.load(open('sitecheck.json'))
+          except Exception:
+              d = []
+              print('مفيش تقرير')
+          for r in d:
+              print('- **%s**: مشاكل %d · تحذيرات %d' % (r['site'], len(r['problems']), len(r['warnings'])))
+              for p in r['problems']:
+                  print('  - ✗ ' + p)
+              for w in r['warnings']:
+                  print('  - ! ' + w)
+          "
+          } >> "$GITHUB_STEP_SUMMARY"
