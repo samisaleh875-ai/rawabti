@@ -44,3 +44,9 @@ html[data-theme="dark"] #stdHeader .stdhdr-btn { color: #f2ecdd !important; back
 html[data-theme="dark"] #stdHeader .stdhdr-btn svg { stroke: #f2ecdd !important; }
 /* ٤) الشريط السفلي ما يغطّيش آخر سطر */
 body { padding-bottom: 78px !important; }
+
+/* أقوى: زرار اللون والإعدادات مش في الشريط السفلي — مكانهم الهيدر */
+html body .si-bar button.si-theme-btn,
+html body .si-bar button.si-settings-btn,
+html body .si-bar .si-theme-btn,
+html body .si-bar .si-settings-btn { display: none !important; visibility: hidden !important; width: 0 !important; min-width: 0 !important; padding: 0 !important; margin: 0 !important; border: 0 !important; }
