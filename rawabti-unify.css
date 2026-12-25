@@ -89,3 +89,11 @@ html[data-theme="dark"] body .si-bar { background: #14231d !important; border-co
 .sec a.card .txt { flex: 1 1 auto !important; text-align: right !important; padding: 0 !important; margin: 0 !important; min-width: 0 !important; }
 .sec a.card .name, .sec a.card .desc { text-align: right !important; margin: 0 !important; padding: 0 !important; }
 .sec a.card .go { margin-inline-start: auto !important; flex: 0 0 auto !important; }
+
+/* الهيدر اللازق: خلفية صلبة + حد سفلي */
+#stdHeader { background: #fffdf9 !important; border-bottom: 1px solid rgba(29,42,36,.12) !important; }
+html[data-theme="dark"] #stdHeader { background: #14231d !important; border-bottom-color: rgba(255,255,255,.14) !important; }
+
+/* نص الكارت: عمود محاذي لليمين جنب الأيقونة */
+.sec a.card .txt { display: flex !important; flex-direction: column !important; align-items: flex-end !important; text-align: right !important; }
+.sec a.card .name, .sec a.card .desc { display: block !important; width: 100% !important; text-align: right !important; }
