@@ -97,3 +97,8 @@ html[data-theme="dark"] #stdHeader { background: #14231d !important; border-bott
 /* نص الكارت: عمود محاذي لليمين جنب الأيقونة */
 .sec a.card .txt { display: flex !important; flex-direction: column !important; align-items: flex-end !important; text-align: right !important; }
 .sec a.card .name, .sec a.card .desc { display: block !important; width: 100% !important; text-align: right !important; }
+
+/* ٢٥ ديسمبر ٢٠٢٦ — هيدر روابطي كان أبيض فاضي (--std-paper) بدل لون الموقع.
+   اللون بقى أخضر روابطي #14532d والنص كريمي — زي باقي مواقع سامي. */
+html[data-theme] .stdhdr,html .stdhdr{background:#14532d!important;--std-brand:#14532d;color:#fffdf8!important;border-bottom:1px solid rgba(255,253,248,.18)!important}
+html .stdhdr .stdhdr-name,html .stdhdr a,html .stdhdr button,html .stdhdr span{color:#fffdf8!important}
