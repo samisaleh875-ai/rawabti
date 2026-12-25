@@ -80,3 +80,12 @@ html[data-theme="dark"] body .si-bar { background: #14231d !important; border-co
   #stdHeader .stdhdr-name { font-size: 14px !important; }
   #stdHeader .stdhdr-right, #stdHeader .stdhdr-left { gap: 3px !important; }
 }
+
+/* عنوان القسم: مساحة يمين زي الكروت */
+.sec h2 { padding-right: 14px !important; padding-left: 0 !important; }
+
+/* الكارت: الأيقونة يمين، وبعدها الاسم والوصف محاذيين لليمين، و«افتح» على الشمال */
+.sec a.card { justify-content: flex-start !important; gap: 10px !important; }
+.sec a.card .txt { flex: 1 1 auto !important; text-align: right !important; padding: 0 !important; margin: 0 !important; min-width: 0 !important; }
+.sec a.card .name, .sec a.card .desc { text-align: right !important; margin: 0 !important; padding: 0 !important; }
+.sec a.card .go { margin-inline-start: auto !important; flex: 0 0 auto !important; }
