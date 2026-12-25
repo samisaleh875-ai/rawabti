@@ -57,3 +57,10 @@ main, .wrap, #main, footer { padding-bottom: 84px !important; }
 /* الشريط السفلي: خلفية صلبة بدل الشفافية والبلور — شكل نضيف */
 html body .si-bar { background: #fffdf9 !important; border: 1px solid rgba(29,42,36,.12) !important; box-shadow: 0 -2px 12px rgba(29,42,36,.14) !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
 html[data-theme="dark"] body .si-bar { background: #14231d !important; border-color: rgba(255,255,255,.16) !important; }
+
+/* الهيدر: العنوان كامل مش مقطوع + الأدوات في نفس السطر + البحث تحتهم */
+#stdHeader { height: auto !important; max-height: none !important; flex-wrap: wrap !important; align-items: center !important; row-gap: 4px !important; padding: 6px 10px !important; }
+#stdHeader .stdhdr-right { order: 1 !important; flex: 0 0 auto !important; height: auto !important; align-items: center !important; gap: 6px !important; }
+#stdHeader .stdhdr-left { order: 2 !important; flex: 0 0 auto !important; width: auto !important; margin-inline-start: auto !important; justify-content: flex-end !important; gap: 4px !important; }
+#stdHeader .stdhdr-search { order: 3 !important; flex: 1 0 100% !important; margin: 0 !important; }
+#stdHeader .stdhdr-name { overflow: visible !important; max-width: none !important; width: auto !important; flex: 0 0 auto !important; white-space: nowrap !important; line-height: 1.5 !important; }
