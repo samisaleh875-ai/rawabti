@@ -23,6 +23,9 @@
   var hasSheet = !!document.querySelector('link[href*="sami-themes"]');
   st.textContent = (hasSheet ? '' : CSS) + UI;
   (document.head || document.documentElement).appendChild(st);
+  /* ٢٥ ديسمبر ٢٠٢٦ — تحقق: أي لون محفوظ مش من باليتات الموقع يتمسح (كان بيقلب الصفحة لمتغيّرات مش موجودة) */
+  var VALID = {}; try { THEMES.forEach(function(t){ VALID[t.id] = 1; }); VALID['night'] = 1; } catch (e) {}
+  if (saved && !VALID[saved]) { try { localStorage.removeItem(KEY); } catch (e) {} saved = null; }
   if (saved) apply(saved);
   function mount() {
     var btn = document.createElement('button');
