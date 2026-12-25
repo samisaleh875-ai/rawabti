@@ -53,3 +53,7 @@ html body .si-bar .si-settings-btn { display: none !important; visibility: hidde
 
 /* الشريط السفلي ما يغطّيش آخر سطر: الحشو على المحتوى مش على body */
 main, .wrap, #main, footer { padding-bottom: 84px !important; }
+
+/* الشريط السفلي: خلفية صلبة بدل الشفافية والبلور — شكل نضيف */
+html body .si-bar { background: #fffdf9 !important; border: 1px solid rgba(29,42,36,.12) !important; box-shadow: 0 -2px 12px rgba(29,42,36,.14) !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+html[data-theme="dark"] body .si-bar { background: #14231d !important; border-color: rgba(255,255,255,.16) !important; }
