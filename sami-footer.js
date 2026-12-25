@@ -88,12 +88,6 @@
       linksRow.className = 'sami-links';
       if (linkEl) { take(linkEl); linksRow.appendChild(linkEl); }
       else { linksRow.appendChild(document.createTextNode('')); }
-      var hasApps = /تطبيقاتي/.test(norm(linksRow.textContent));
-      if (!hasApps) {
-        if (linksRow.textContent.trim()) linksRow.appendChild(document.createTextNode(' · '));
-        var a = document.createElement('a'); a.href = 'https://sami-apps.pages.dev'; a.textContent = 'تطبيقاتي'; a.target = '_blank'; a.rel = 'noopener';
-        linksRow.appendChild(a);
-      }
       var hasRaw = /روابطي/.test(norm(linksRow.textContent));
       if (!hasRaw) {
         if (linksRow.textContent.trim()) linksRow.appendChild(document.createTextNode(' · '));
