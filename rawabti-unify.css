@@ -72,3 +72,11 @@ html[data-theme="dark"] body .si-bar { background: #14231d !important; border-co
 #stdHeader .stdhdr-btn { width: 30px !important; height: 30px !important; min-width: 30px !important; padding: 0 !important; }
 #stdHeader .stdhdr-btn svg { width: 18px !important; height: 18px !important; }
 #stdHeader .stdhdr-name { font-size: 15px !important; }
+
+/* شاشات ضيقة (٣٦٠): الهيدر يفضل سطرين */
+@media (max-width: 374px) {
+  #stdHeader .stdhdr-btn { width: 26px !important; height: 26px !important; min-width: 26px !important; }
+  #stdHeader .stdhdr-btn svg { width: 15px !important; height: 15px !important; }
+  #stdHeader .stdhdr-name { font-size: 14px !important; }
+  #stdHeader .stdhdr-right, #stdHeader .stdhdr-left { gap: 3px !important; }
+}
