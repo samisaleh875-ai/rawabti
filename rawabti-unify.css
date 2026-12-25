@@ -25,3 +25,8 @@ html body{padding-bottom:18px!important}
 /* زرار تكبير الخط (sami-a11y) بيتركّب جوّه الهيدر — عنصر عادي مش عائم */
 html header sami-a11y{position:relative!important;inset:auto!important;display:inline-flex!important;align-items:center!important;margin:0 2px!important;z-index:6!important}
 html header sami-a11y section{position:absolute!important;inset-block-start:calc(100% + 6px)!important;inset-block-end:auto!important}
+
+/* شاشات الكمبيوتر: مفيش أدوات عايمة — زرار الألوان واحد بس في الهيدر (#stdColors) */
+@media (min-width: 1024px) {
+  .si-bar { display: none !important; }
+}
