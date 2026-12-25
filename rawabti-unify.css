@@ -30,3 +30,17 @@ html header sami-a11y section{position:absolute!important;inset-block-start:calc
 @media (min-width: 1024px) {
   .si-bar { display: none !important; }
 }
+
+/* ===== تنضيف الواجهة (٢٥ ديسمبر) ===== */
+/* ١) زرار اللون واحد بس: اللي في الهيدر (#stdColors). نشيل نسخة الشريط السفلي */
+.si-bar button[title="ألوان الموقع"], .si-bar .si-theme-btn, .si-bar [class*="theme-btn"] { display: none !important; }
+/* ٢) الهيدر ينزل من ١٧٨px لحد ~١٠٤px */
+#stdHeader { min-height: 0 !important; height: auto !important; max-height: 104px !important; padding: 6px 10px !important; row-gap: 4px !important; }
+#stdHeader .stdhdr-btn, #stdHeader .stdhdr-name { height: 34px !important; min-height: 34px !important; }
+/* ٣) صف الأيقونات يبان: تباين كافي بدل أبيض على أبيض */
+#stdHeader .stdhdr-btn { color: #1d2a24 !important; background: rgba(29,42,36,.08) !important; border-radius: 10px !important; }
+#stdHeader .stdhdr-btn svg { stroke: #1d2a24 !important; fill: none !important; }
+html[data-theme="dark"] #stdHeader .stdhdr-btn { color: #f2ecdd !important; background: rgba(255,255,255,.12) !important; }
+html[data-theme="dark"] #stdHeader .stdhdr-btn svg { stroke: #f2ecdd !important; }
+/* ٤) الشريط السفلي ما يغطّيش آخر سطر */
+body { padding-bottom: 78px !important; }
