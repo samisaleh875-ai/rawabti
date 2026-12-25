@@ -1,10 +1,1 @@
-{
-  "app": "روابطي",
-  "package": "com.samiapps.rawabti",
-  "versionName": "1.0.1",
-  "versionCode": 2,
-  "apk": "/rawabti/app.apk",
-  "bytes": 45865,
-  "sha256": "5e24eb82c4df1e6accba28f65d8046bc0fcb82d4671b199e374886c41ea4985d",
-  "updated": "2026-12-24"
-}
+{"build": "20261225-1508", "ts": "2026-12-25T13:08:01Z"}
