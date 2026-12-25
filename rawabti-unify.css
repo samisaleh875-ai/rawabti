@@ -64,3 +64,11 @@ html[data-theme="dark"] body .si-bar { background: #14231d !important; border-co
 #stdHeader .stdhdr-left { order: 2 !important; flex: 0 0 auto !important; width: auto !important; margin-inline-start: auto !important; justify-content: flex-end !important; gap: 4px !important; }
 #stdHeader .stdhdr-search { order: 3 !important; flex: 1 0 100% !important; margin: 0 !important; }
 #stdHeader .stdhdr-name { overflow: visible !important; max-width: none !important; width: auto !important; flex: 0 0 auto !important; white-space: nowrap !important; line-height: 1.5 !important; }
+
+/* الهيدر: مساحة للشريط الرفيع على اليمين + صف واحد للعنوان والأدوات */
+#stdHeader { padding-right: 28px !important; padding-left: 10px !important; }
+#stdHeader .stdhdr-right { height: 34px !important; gap: 4px !important; }
+#stdHeader .stdhdr-left { height: 34px !important; }
+#stdHeader .stdhdr-btn { width: 30px !important; height: 30px !important; min-width: 30px !important; padding: 0 !important; }
+#stdHeader .stdhdr-btn svg { width: 18px !important; height: 18px !important; }
+#stdHeader .stdhdr-name { font-size: 15px !important; }
