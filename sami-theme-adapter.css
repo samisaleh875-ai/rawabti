@@ -16,7 +16,7 @@ html[data-jqt="navy"],html[data-jqt="charcoal"],html[data-jqt="night"]{
   --sc-bg:var(--si-bg); --sc-panel:var(--si-card); --sc-panel2:var(--si-bg2);
   --sc-line:var(--si-line); --sc-ink:var(--si-ink); --sc-muted:var(--si-muted);
   --sc-accent:var(--t-accent);
-  --sc-header:#0c1611; --sc-header-ink:#e9f0ea;
+  --sc-header:var(--si-hd1); --sc-header-ink:#1b1408;
 }
 
 html[data-jqt] body{background:var(--sc-bg)!important;color:var(--sc-ink)!important}
