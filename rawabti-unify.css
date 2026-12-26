@@ -122,3 +122,12 @@ nav[aria-label="تنقّل سريع"]{display:none!important}
 
 /* شريط أدوات الصفحة العائم (.si-bar) بيغطّي المحتوى على الموبايل وأدواته موجودة في الهيدر */
 @media (max-width:600px){.si-bar{display:none!important}}
+
+/* ٢٦ ديسمبر ٢٠٢٦ — قاعدة سامي: الهيدر صف واحد. أيقونات أقصى الشمال · الاسم أقصى اليمين · البحث في النص · مفيش صف تاني */
+#stdHeader .stdhdr-right{order:1!important;flex:0 0 auto!important}
+#stdHeader .stdhdr-search{order:2!important;flex:1 1 auto!important;min-width:0!important;margin:0 6px!important}
+#stdHeader .stdhdr-left{order:3!important;flex:0 0 auto!important;margin-inline-start:0!important}
+@media (max-width:520px){
+  #stdHeader .stdhdr-search{display:none!important}
+  #stdHeader .stdhdr-btn{width:26px!important;height:26px!important;min-width:26px!important}
+}
