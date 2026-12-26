@@ -118,4 +118,4 @@ html .stdhdr .stdhdr-name,html .stdhdr a,html .stdhdr button,html .stdhdr span{c
 .stdhdr-search input::placeholder{color:rgba(255,253,248,.72)!important}
 .stdhdr-search button{color:var(--sc-header-ink,#fffdf8)!important}
 /* التنقّل السريع العائم (→ ← ↑ ↓) مالوش لازمة في صفحة واحدة — بيتشال */
-nav[aria-label="تنقّل سريع"]{display:none!important}
+.sami-nav,nav[aria-label="تنقّل سريع"]{display:none!important}
