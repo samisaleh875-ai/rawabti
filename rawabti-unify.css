@@ -91,7 +91,7 @@ html[data-theme="dark"] body .si-bar { background: #14231d !important; border-co
 .sec a.card .go { margin-inline-start: auto !important; flex: 0 0 auto !important; }
 
 /* الهيدر اللازق: خلفية صلبة + حد سفلي */
-#stdHeader { background: #14532d !important; color: #fffdf8 !important; border-bottom: 1px solid rgba(255,253,248,.18) !important; }
+#stdHeader { background: var(--sc-header,#14532d) !important; color: #fffdf8 !important; border-bottom: 1px solid rgba(255,253,248,.18) !important; }
 #stdHeader .stdhdr-btn { color:#fffdf8 !important; background:rgba(255,253,248,.14) !important; }
 #stdHeader .stdhdr-btn svg { stroke:#fffdf8 !important; }
 #stdHeader .stdhdr-name { color:#fffdf8 !important; }
@@ -103,5 +103,11 @@ html[data-theme="dark"] #stdHeader { background: #14231d !important; border-bott
 
 /* ٢٥ ديسمبر ٢٠٢٦ — هيدر روابطي كان أبيض فاضي (--std-paper) بدل لون الموقع.
    اللون بقى أخضر روابطي #14532d والنص كريمي — زي باقي مواقع سامي. */
-html[data-theme] .stdhdr,html .stdhdr{background:#14532d!important;--std-brand:#14532d;color:#fffdf8!important;border-bottom:1px solid rgba(255,253,248,.18)!important}
+html[data-theme] .stdhdr,html .stdhdr{background:var(--sc-header,#14532d)!important;--std-brand:var(--sc-accent,#14532d);color:var(--sc-header-ink,#fffdf8)!important;border-bottom:1px solid rgba(255,253,248,.18)!important}
 html .stdhdr .stdhdr-name,html .stdhdr a,html .stdhdr button,html .stdhdr span{color:#fffdf8!important}
+
+/* ٢٦ ديسمبر ٢٠٢٦ — تراكب «روابطي» و«أضف للمفضلة» في الركن: تخطيط صف واحد بمسافات */
+.stdhdr-right{display:flex;align-items:center;gap:10px;min-width:0;flex-wrap:nowrap}
+.stdhdr-right .stdhdr-name{white-space:nowrap;flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.stdhdr-right .stdhdr-fav{flex:0 0 auto}
+.stdhdr-fav span{display:none}

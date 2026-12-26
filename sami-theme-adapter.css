@@ -1,3 +1,14 @@
+:root{
+  /* لوحة روابطي الواحدة — كل لون في الصفحة بيقرا من هنا */
+  --sc-bg:#f6f2e8; --sc-panel:#fffdf8; --sc-panel2:#efe9dc; --sc-line:#e2dccb;
+  --sc-ink:#1d2a24; --sc-muted:#5f6f67; --sc-accent:#14532d;
+  --sc-header:#14532d; --sc-header-ink:#fffdf8;
+}
+html[data-theme="dark"],html[data-theme="night"],html[data-mode="dark"]{
+  --sc-bg:#0f1713; --sc-panel:#16211c; --sc-panel2:#1b2620; --sc-line:#2b3a32;
+  --sc-ink:#e9f0ea; --sc-muted:#a6b5ac; --sc-accent:#7fbf9a;
+  --sc-header:#0c1611; --sc-header-ink:#e9f0ea;
+}
 /* ===== طبقة السمات فوق تصميم المواقع (٢١ ديسمبر ٢٠٢٦) =====
    بتربط متغيرات المواقع (--si-* · --t-*) بمتغيرات حزمة الألوان (--sc-*)،
    وبتضمن إن نص الهيدر يقرا في كل سمة. مفيش أي تغيير في التخطيط. */
@@ -14,10 +25,10 @@ html[data-theme] body{background:var(--sc-bg)!important;color:var(--sc-ink)!impo
 /* الهيدر: خلفية من السمات ونص بلون الحبر — بدل النص الكريمي اللي كان بيختفي على الفاتح */
 html[data-theme] header,html[data-theme] .site-header,html[data-theme] .topbar,
 html[data-theme] .navbar,html[data-theme] .top,html[data-theme] .sami-headbar{
-  background:var(--sc-panel2)!important;color:var(--sc-ink)!important;border-color:var(--sc-line)!important}
+  background:var(--sc-header)!important;color:var(--sc-header-ink)!important;border-color:var(--sc-line)!important}
 html[data-theme] header a,html[data-theme] header button,html[data-theme] header span,html[data-theme] header h1,
 html[data-theme] header h2,html[data-theme] header p,html[data-theme] .site-header a,
-html[data-theme] .top a,html[data-theme] .top span,html[data-theme] .top button{color:var(--sc-ink)!important}
+html[data-theme] .top a,html[data-theme] .top span,html[data-theme] .top button{color:var(--sc-header-ink)!important}
 html[data-theme] .card,html[data-theme] .box,html[data-theme] .panel,html[data-theme] article{
   background:var(--sc-panel)!important;border-color:var(--sc-line)!important;color:var(--sc-ink)!important}
 html[data-theme] footer{background:var(--sc-panel2)!important;color:var(--sc-muted)!important;border-color:var(--sc-line)!important}
