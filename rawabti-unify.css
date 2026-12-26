@@ -165,3 +165,12 @@ nav[aria-label="تنقّل سريع"]{display:none!important}
 #stdTools #stdInstall{order:3!important}
 #stdTools #stdIndex{order:2!important}
 #stdTools #stdFav{order:1!important}
+
+/* ٢٦ ديسمبر ٢٠٢٦ — اللغة والوصولية بقوا جوّه صندوق الأدوات: نفس مقاس الأيقونات على الموبايل */
+@media (max-width:520px){
+  #stdTools .sami-headbar-lang,#stdTools .sami-hb-a11y{width:28px!important;min-width:28px!important;height:28px!important;min-height:28px!important;font-size:12px!important;border-radius:9px!important}
+  #stdTools .sami-headbar-lang svg{width:16px!important;height:16px!important}
+}
+@media (max-width:380px){
+  #stdTools .sami-headbar-lang,#stdTools .sami-hb-a11y{width:26px!important;min-width:26px!important;height:26px!important;min-height:26px!important}
+}
