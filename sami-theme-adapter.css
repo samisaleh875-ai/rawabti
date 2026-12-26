@@ -1,38 +1,48 @@
-/* لوحة مشتقة من السمة المختارة فعلاً (data-jqt) — sami-themes.css هو مصدرها.
-   :root احتياطي بس لو JS مقفول (مفيش data-jqt). */
+/* ===== طبقة السمات فوق تصميم المواقع (٢٦ ديسمبر ٢٠٢٦) =====
+   نظام واحد بس: html[data-jqt] — اللي بيحطه sami-colors.js.
+   اللوحة --sc-* معرّفة هنا، وكل قاعدة في الملف على html[data-jqt].
+   مفيش أي قاعدة على سمة data-theme المتخلّفة (دايمًا sky).
+   مفيش تغيير في التخطيط. */
+
+/* احتياطي لو JS مقفول (مفيش data-jqt) */
 :root{
   --sc-bg:#f6f2e8; --sc-panel:#fffdf8; --sc-panel2:#efe9dc; --sc-line:#e2dccb;
   --sc-ink:#1d2a24; --sc-muted:#5f6f67; --sc-accent:#14532d;
   --sc-header:#14532d; --sc-header-ink:#fdf9ee;
 }
-html[data-jqt]{
-  --sc-bg:var(--si-bg); --sc-panel:var(--si-card); --sc-panel2:var(--si-bg2);
-  --sc-line:var(--si-line); --sc-ink:var(--si-ink); --sc-muted:var(--si-muted);
-  --sc-accent:var(--t-accent); --sc-header:var(--si-hd1); --sc-header-ink:#fdf9ee;
-}
-/* ===== طبقة السمات فوق تصميم المواقع (٢١ ديسمبر ٢٠٢٦) =====
-   بتربط متغيرات المواقع (--si-* · --t-*) بمتغيرات حزمة الألوان (--sc-*)،
-   وبتضمن إن نص الهيدر يقرا في كل سمة. مفيش أي تغيير في التخطيط. */
-/* الهيدر: خلفية من السمات ونص بلون الحبر — بدل النص الكريمي اللي كان بيختفي على الفاتح */
-html[data-theme]:not([data-jqt]) header,html[data-theme]:not([data-jqt]) .site-header,html[data-theme]:not([data-jqt]) .topbar,
-html[data-theme]:not([data-jqt]) .navbar,html[data-theme]:not([data-jqt]) .top,html[data-theme]:not([data-jqt]) .sami-headbar{
-  background:var(--sc-header)!important;color:var(--sc-header-ink)!important;border-color:var(--sc-line)!important}
-html[data-theme]:not([data-jqt]) header a,html[data-theme]:not([data-jqt]) header button,html[data-theme]:not([data-jqt]) header span,html[data-theme]:not([data-jqt]) header h1,
-html[data-theme]:not([data-jqt]) header h2,html[data-theme]:not([data-jqt]) header p,html[data-theme]:not([data-jqt]) .site-header a,
-html[data-theme]:not([data-jqt]) .top a,html[data-theme]:not([data-jqt]) .top span,html[data-theme]:not([data-jqt]) .top button{color:var(--sc-header-ink)!important}
-html[data-theme]:not([data-jqt]) .card,html[data-theme]:not([data-jqt]) .box,html[data-theme]:not([data-jqt]) .panel,html[data-theme]:not([data-jqt]) article{
-  background:var(--sc-panel)!important;border-color:var(--sc-line)!important;color:var(--sc-ink)!important}
-html[data-theme]:not([data-jqt]) footer{background:var(--sc-panel2)!important;color:var(--sc-muted)!important;border-color:var(--sc-line)!important}
-/* زرار الألوان: مكانه في الهيدر، في نفس المكان في كل موقع */
-html[data-theme]:not([data-jqt]) .sc-wrap, .sc-wrap{margin-inline-start:8px;display:inline-flex;align-items:center;position:relative}
 
-/* الزرار في السمات الغامقة: خلفية من لون الهيدر ونصه — أزواج مصممة للتباين */
-.go{background:var(--si-hd1,var(--sc-accent))!important;color:#fdf9ee!important}
-.go .ar,.go .en,.go span{color:#fdf9ee!important;background:transparent!important}
-html[data-jqt="night"] .go,html[data-jqt="gold"] .go,html[data-jqt="sand"] .go,html[data-jqt="amber"] .go{
-  color:#1b1a14!important}
-html[data-jqt="night"] body .go .ar,html[data-jqt="night"] body .go .en,
-html[data-jqt="gold"] body .go .ar,html[data-jqt="gold"] body .go .en,
-html[data-jqt="sand"] body .go .ar,html[data-jqt="sand"] body .go .en,
-html[data-jqt="amber"] body .go .ar,html[data-jqt="amber"] body .go .en{
-  color:#1b1a14!important;background:transparent!important}
+/* السمات الغامقة */
+html[data-jqt="navy"],html[data-jqt="charcoal"],html[data-jqt="night"]{
+  --sc-bg:#0f1713; --sc-panel:#16211c; --sc-panel2:#1b2620; --sc-line:#2b3a32;
+  --sc-ink:#e9f0ea; --sc-muted:#a6b5ac; --sc-accent:#7fbf9a;
+  --sc-header:#0c1611; --sc-header-ink:#e9f0ea;
+}
+
+html[data-jqt] body{background:var(--sc-bg)!important;color:var(--sc-ink)!important}
+
+/* الهيدر */
+html[data-jqt] header,html[data-jqt] .site-header,html[data-jqt] .topbar,
+html[data-jqt] .navbar,html[data-jqt] .top,html[data-jqt] .sami-headbar{
+  background:var(--sc-header)!important;color:var(--sc-header-ink)!important;border-color:var(--sc-line)!important}
+html[data-jqt] header a,html[data-jqt] header button,html[data-jqt] header span,html[data-jqt] header h1,
+html[data-jqt] header h2,html[data-jqt] header p,html[data-jqt] .site-header a,
+html[data-jqt] .top a,html[data-jqt] .top span,html[data-jqt] .top button{color:var(--sc-header-ink)!important}
+
+/* الكروت والفوتر */
+html[data-jqt] .card,html[data-jqt] .box,html[data-jqt] .panel,html[data-jqt] article{
+  background:var(--sc-panel)!important;border-color:var(--sc-line)!important;color:var(--sc-ink)!important}
+html[data-jqt] footer{background:var(--sc-panel2)!important;color:var(--sc-muted)!important;border-color:var(--sc-line)!important}
+
+/* زرار الألوان: مكانه في الهيدر، في نفس المكان في كل موقع */
+html[data-jqt] .sc-wrap, .sc-wrap{margin-inline-start:8px;display:inline-flex;align-items:center;position:relative}
+
+/* زرار «افتح»: خلفية اللون الأساسي، والنص من عائلة الخلفية */
+.go{background:var(--sc-accent)!important;color:#fdf9ee!important}
+.go .ar,.go .en,.go span{color:inherit!important;background:transparent!important}
+/* في السمات الغامقة اللون الأساسي فاتح → النص غامق */
+html[data-jqt="navy"] .go,html[data-jqt="charcoal"] .go,html[data-jqt="night"] .go{
+  color:var(--sc-bg)!important}
+html[data-jqt="navy"] body .go .ar,html[data-jqt="navy"] body .go .en,
+html[data-jqt="charcoal"] body .go .ar,html[data-jqt="charcoal"] body .go .en,
+html[data-jqt="night"] body .go .ar,html[data-jqt="night"] body .go .en{
+  color:var(--sc-bg)!important;background:transparent!important}
