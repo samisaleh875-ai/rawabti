@@ -39,6 +39,7 @@ html[data-theme] .sc-wrap, .sc-wrap{margin-inline-start:8px;display:inline-flex;
 html[data-theme="dark"] .go,html[data-theme="night"] .go,html[data-theme="graphite"] .go,
 html[data-theme="plum"] .go,html[data-theme="forest"] .go,html[data-mode="dark"] .go{
   color:var(--sc-bg)!important}
-html[data-theme="dark"] .go span,html[data-theme="night"] .go span,html[data-theme="graphite"] .go span,
-html[data-theme="plum"] .go span,html[data-theme="forest"] .go span,html[data-mode="dark"] .go span{
+html[data-theme="dark"] body .go .ar,html[data-theme="dark"] body .go .en,html[data-theme="night"] body .go .ar,html[data-theme="night"] body .go .en,
+html[data-theme="graphite"] body .go .ar,html[data-theme="graphite"] body .go .en,html[data-theme="plum"] body .go .ar,html[data-theme="plum"] body .go .en,
+html[data-theme="forest"] body .go .ar,html[data-theme="forest"] body .go .en,html[data-mode="dark"] body .go .ar,html[data-mode="dark"] body .go .en{
   color:var(--sc-bg)!important;background:transparent!important}
