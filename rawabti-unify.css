@@ -119,3 +119,6 @@ html .stdhdr .stdhdr-name,html .stdhdr a,html .stdhdr button,html .stdhdr span{c
 .stdhdr-search button{color:var(--sc-header-ink,#fffdf8)!important}
 /* التنقّل السريع العائم (→ ← ↑ ↓) مالوش لازمة في صفحة واحدة — بيتشال */
 nav[aria-label="تنقّل سريع"]{display:none!important}
+
+/* شريط أدوات الصفحة العائم (.si-bar) بيغطّي المحتوى على الموبايل وأدواته موجودة في الهيدر */
+@media (max-width:600px){.si-bar{display:none!important}}
