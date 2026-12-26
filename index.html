@@ -537,7 +537,7 @@ sami-a11y{top:calc(var(--std-hdr-h,0px) + 12px)!important}
         inst = document.getElementById('stdInstall'), colors = document.getElementById('stdColors'),
         lang = h.querySelector('.sami-headbar-lang'), a11y = h.querySelector('.sami-hb-a11y'),
         bar = h.querySelector('.sami-headbar');
-    [fav, idx, inst, a11y, lang, colors].forEach(function (el) { if (el && el.parentNode !== tools) tools.appendChild(el); });
+    [colors, lang, a11y, inst, idx, fav].forEach(function (el) { if (el && el.parentNode !== tools) tools.appendChild(el); });
     if (bar && !bar.children.length) bar.remove();
     var btn = document.getElementById('stdMenu'), d = document.getElementById('stdDrawer');
     if (!btn || !d || btn.__wired) return;
