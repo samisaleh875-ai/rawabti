@@ -131,3 +131,29 @@ nav[aria-label="تنقّل سريع"]{display:none!important}
   #stdHeader .stdhdr-search{display:none!important}
   #stdHeader .stdhdr-btn{width:26px!important;height:26px!important;min-width:26px!important}
 }
+
+/* ٢٦ ديسمبر ٢٠٢٦ — درج القائمة (نفس منظومة سند/مِعراج، بألوان الموقع الموجودة) */
+.stdDrawer{position:fixed;inset:0;z-index:890;display:block;pointer-events:none}
+.stdDrawer[hidden]{display:none!important}
+.stdDrawer-scrim{position:absolute;inset-block-start:64px;pointer-events:auto;width:100%;height:calc(100% - 64px);border:0;padding:0;background:rgba(6,12,10,.55);cursor:pointer}
+.stdDrawer-box{position:absolute;inset-block-start:64px;inset-inline-start:0;inset-inline-end:auto;width:min(320px,86vw);height:calc(100% - 64px);overflow:auto;pointer-events:auto;
+  background:var(--sc-card,#fffdf8);color:var(--sc-ink,#14202b);border-inline-end:1px solid var(--sc-line,#dcd6c8);
+  padding:14px;display:flex;flex-direction:column;gap:6px;box-shadow:14px 0 40px rgba(0,0,0,.28)}
+.stdDrawer-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;font-weight:800;font-size:17px;color:var(--sc-header,#14532d)}
+.stdDrawer-box a{display:block;padding:12px;border-radius:12px;text-decoration:none;font-weight:700;color:var(--sc-ink,#14202b);border:1px solid transparent}
+.stdDrawer-box a:hover,.stdDrawer-box a:focus-visible{background:var(--sc-bg,#f4f1e6);border-color:var(--sc-line,#dcd6c8)}
+@media (max-width:520px){
+  #stdHeader .stdhdr-btn{width:28px!important;height:28px!important;min-width:28px!important;padding:0!important}
+  #stdHeader .stdhdr-btn svg{width:16px!important;height:16px!important}
+  #stdHeader .stdhdr-name{font-size:13px!important}
+  #stdHeader .stdhdr-right,#stdHeader .stdhdr-left{gap:2px!important}
+  #stdHeader .sami-headbar .sami-hb-a11y,#stdHeader .sami-headbar .sami-headbar-lang{width:28px!important;min-width:28px!important;font-size:12px!important}
+  #stdHeader #stdShare{display:none!important}
+}
+@media (max-width:380px){
+  #stdHeader .stdhdr-btn{width:26px!important;height:26px!important;min-width:26px!important}
+  #stdHeader .stdhdr-btn svg{width:15px!important;height:15px!important}
+  #stdHeader .stdhdr-right,#stdHeader .stdhdr-left{gap:1px!important}
+  #stdHeader .sami-hb-a11y{display:none!important}
+  #stdHeader .sami-headbar-lang{width:26px!important;min-width:26px!important}
+}
