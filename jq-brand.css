@@ -29,5 +29,5 @@ a{font-size:max(16px,1em)!important}
 
 /* إصلاح تباين (ألوان فقط) — ٢١ ديسمبر ٢٠٢٦ */
 .go .ar, a.card .go span.ar, footer a.sami-apk{color:#fffdf8!important}
-.go .ar, a.card .go span.ar{background-color:#8c6b3f!important}
+.go .ar, a.card .go span.ar{background-color:transparent!important}
 footer a.sami-apk{background-color:#8c6b3f!important}

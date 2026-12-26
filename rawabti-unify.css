@@ -111,3 +111,11 @@ html .stdhdr .stdhdr-name,html .stdhdr a,html .stdhdr button,html .stdhdr span{c
 .stdhdr-right .stdhdr-name{white-space:nowrap;flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
 .stdhdr-right .stdhdr-fav{flex:0 0 auto}
 .stdhdr-fav span{display:none}
+
+/* ٢٦ ديسمبر ٢٠٢٦ — مربع البحث من عائلة الشريط بدل الأبيض العريض */
+.stdhdr-search{background:rgba(255,253,248,.14)!important;height:36px!important;min-width:180px!important}
+.stdhdr-search input{color:var(--sc-header-ink,#fffdf8)!important}
+.stdhdr-search input::placeholder{color:rgba(255,253,248,.72)!important}
+.stdhdr-search button{color:var(--sc-header-ink,#fffdf8)!important}
+/* التنقّل السريع العائم (→ ← ↑ ↓) مالوش لازمة في صفحة واحدة — بيتشال */
+nav[aria-label="تنقّل سريع"]{display:none!important}
