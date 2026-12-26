@@ -106,7 +106,7 @@ html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!import
 <link rel="canonical" href="https://samisaleh875-ai.github.io/rawabti/">
 <link rel="stylesheet" href="/sami-themes.css?v=20261226v">
 <link rel="stylesheet" href="/sami-icons.css?v=20261226c">
-<link rel="stylesheet" href="/rawabti-unify.css?v=20261226h">
+<link rel="stylesheet" href="/rawabti-unify.css?v=20261226i">
 <style id="rawabti-hero-fit">
 @media (max-width:480px){
   .header-in{flex-wrap:wrap!important;row-gap:6px!important}
@@ -216,7 +216,7 @@ html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!import
      الأيقونات كلها من Lucide بمساراتها الأصلية — ممنوع ترسم أي أيقونة بإيدك. -->
 <header class="stdhdr" id="stdHeader">
   <div class="stdhdr-right">
-    <a class="stdhdr-name" href="/">روابطي</a>
+    <button class="stdhdr-btn stdhdr-menu" id="stdMenu" type="button" aria-label="القائمة" title="القائمة" aria-expanded="false" aria-controls="stdDrawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><a class="stdhdr-name" href="/">روابطي</a>
     <button class="stdhdr-btn stdhdr-fav" id="stdFav" type="button" aria-label="أضف للمفضلة" title="أضف للمفضلة">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
       <span>أضف للمفضلة</span>
@@ -512,5 +512,45 @@ sami-a11y{top:calc(var(--std-hdr-h,0px) + 12px)!important}
 <script src="/sami-icons.js?v=20261226c" defer></script>
 <script src="/sami-actions.js" defer></script>
 </script><link rel="stylesheet" href="/sami-colors.css?v=20261226c"><script src="/sami-colors.js?v=20261226v" data-site="rawabti" data-name="روابطي" data-icon="/brand/rawabti-v1/icon-192.png" defer></script><script src="/sami-header.js?v=20261226c" data-site="rawabti" data-name="روابطي" data-icon="/brand/rawabti-v1/icon-192.png" data-mount="#stdColors" data-lang="existing" data-install="existing" data-hide="stdFav,stdIndex,stdShare" defer></script>
-<script src="/rawabti/fresh.js?v=20261226c" defer></script></body>
+<script src="/rawabti/fresh.js?v=20261226c" defer></script>
+<div class="stdDrawer" id="stdDrawer" hidden>
+  <button class="stdDrawer-scrim" type="button" aria-label="إغلاق القائمة" data-std-close></button>
+  <nav class="stdDrawer-box" aria-label="أقسام الموقع">
+    <div class="stdDrawer-head"><span>روابطي</span>
+      <button class="stdhdr-btn" type="button" data-std-close aria-label="إغلاق" title="إغلاق">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <a href="https://samisaleh875-ai.github.io/rawafed/sanad/">سند</a>
+    <a href="https://samisaleh875-ai.github.io/rawafed/projects/">مشروعك</a>
+    <a href="https://samisaleh875-ai.github.io/rawafed/store/">المتجر</a>
+    <a href="https://samisaleh875-ai.github.io/rawafed/eshtaghal/">اشتغل من البيت</a>
+    <a href="https://samisaleh875-ai.github.io/rawafed/tools/">الأدوات</a>
+    <a href="https://samisaleh875-ai.github.io/rawafed/#library">المكتبة</a>
+  </nav>
+</div>
+<script>
+/* ٢٦ ديسمبر ٢٠٢٦ — قاعدة سامي: زرار القائمة جنب الاسم، وكل الأدوات في مجموعة واحدة أقصى الشمال */
+(function () {
+  function fix() {
+    var h = document.getElementById('stdHeader'); if (!h) return;
+    var tools = document.getElementById('stdTools'); if (!tools) return;
+    var fav = document.getElementById('stdFav'), idx = document.getElementById('stdIndex'),
+        inst = document.getElementById('stdInstall'), colors = document.getElementById('stdColors'),
+        lang = h.querySelector('.sami-headbar-lang'), a11y = h.querySelector('.sami-hb-a11y'),
+        bar = h.querySelector('.sami-headbar');
+    [fav, idx, inst, a11y, lang, colors].forEach(function (el) { if (el && el.parentNode !== tools) tools.appendChild(el); });
+    if (bar && !bar.children.length) bar.remove();
+    var btn = document.getElementById('stdMenu'), d = document.getElementById('stdDrawer');
+    if (!btn || !d || btn.__wired) return;
+    btn.__wired = 1;
+    function open(v) { d.hidden = !v; btn.setAttribute('aria-expanded', v ? 'true' : 'false'); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); open(d.hidden); });
+    d.addEventListener('click', function (e) { if (e.target.closest('[data-std-close]')) open(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !d.hidden) open(false); });
+  }
+  if (document.readyState === 'complete') setTimeout(fix, 60);
+  else window.addEventListener('load', function () { setTimeout(fix, 60); });
+  setTimeout(fix, 700);
+})();
+</script>
+</body>
 </html>
