@@ -4,7 +4,7 @@
   --sc-ink:#1d2a24; --sc-muted:#5f6f67; --sc-accent:#14532d;
   --sc-header:#14532d; --sc-header-ink:#fffdf8;
 }
-html[data-theme="dark"],html[data-theme="night"],html[data-mode="dark"]{
+html[data-theme="dark"],html[data-theme="night"],html[data-theme="graphite"],html[data-theme="plum"],html[data-theme="forest"],html[data-mode="dark"]{
   --sc-bg:#0f1713; --sc-panel:#16211c; --sc-panel2:#1b2620; --sc-line:#2b3a32;
   --sc-ink:#e9f0ea; --sc-muted:#a6b5ac; --sc-accent:#7fbf9a;
   --sc-header:#0c1611; --sc-header-ink:#e9f0ea;
@@ -34,3 +34,11 @@ html[data-theme] .card,html[data-theme] .box,html[data-theme] .panel,html[data-t
 html[data-theme] footer{background:var(--sc-panel2)!important;color:var(--sc-muted)!important;border-color:var(--sc-line)!important}
 /* زرار الألوان: مكانه في الهيدر، في نفس المكان في كل موقع */
 html[data-theme] .sc-wrap, .sc-wrap{margin-inline-start:8px;display:inline-flex;align-items:center;position:relative}
+
+/* الوضع الغامق: زرار «افتح» أخضر فاتح → النص غامق عشان يبان (كان أبيض على أخضر فاتح = تباين ضعيف) */
+html[data-theme="dark"] .go,html[data-theme="night"] .go,html[data-theme="graphite"] .go,
+html[data-theme="plum"] .go,html[data-theme="forest"] .go,html[data-mode="dark"] .go{
+  color:var(--sc-bg)!important}
+html[data-theme="dark"] .go span,html[data-theme="night"] .go span,html[data-theme="graphite"] .go span,
+html[data-theme="plum"] .go span,html[data-theme="forest"] .go span,html[data-mode="dark"] .go span{
+  color:var(--sc-bg)!important;background:transparent!important}
