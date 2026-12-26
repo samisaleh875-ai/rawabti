@@ -157,3 +157,11 @@ nav[aria-label="تنقّل سريع"]{display:none!important}
   #stdHeader .sami-hb-a11y{display:none!important}
   #stdHeader .sami-headbar-lang{width:26px!important;min-width:26px!important}
 }
+
+/* ٢٦ ديسمبر ٢٠٢٦ — ترتيب مجموعة الشمال صريحًا (قاعدة سامي): ألوان · لغات · وصولية · تثبيت · فهرس · مفضلة */
+#stdTools #stdColors{order:6!important}
+#stdTools .sami-headbar-lang{order:5!important}
+#stdTools .sami-hb-a11y{order:4!important}
+#stdTools #stdInstall{order:3!important}
+#stdTools #stdIndex{order:2!important}
+#stdTools #stdFav{order:1!important}
