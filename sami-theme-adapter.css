@@ -13,8 +13,9 @@
 
 /* السمات الغامقة */
 html[data-jqt="navy"],html[data-jqt="charcoal"],html[data-jqt="night"]{
-  --sc-bg:#0f1713; --sc-panel:#16211c; --sc-panel2:#1b2620; --sc-line:#2b3a32;
-  --sc-ink:#e9f0ea; --sc-muted:#a6b5ac; --sc-accent:#7fbf9a;
+  --sc-bg:var(--si-bg); --sc-panel:var(--si-card); --sc-panel2:var(--si-bg2);
+  --sc-line:var(--si-line); --sc-ink:var(--si-ink); --sc-muted:var(--si-muted);
+  --sc-accent:var(--t-accent);
   --sc-header:#0c1611; --sc-header-ink:#e9f0ea;
 }
 
@@ -41,8 +42,8 @@ html[data-jqt] .sc-wrap, .sc-wrap{margin-inline-start:8px;display:inline-flex;al
 .go .ar,.go .en,.go span{color:inherit!important;background:transparent!important}
 /* في السمات الغامقة اللون الأساسي فاتح → النص غامق */
 html[data-jqt="navy"] .go,html[data-jqt="charcoal"] .go,html[data-jqt="night"] .go{
-  color:var(--sc-bg)!important}
+  color:var(--sc-ink)!important}
 html[data-jqt="navy"] body .go .ar,html[data-jqt="navy"] body .go .en,
 html[data-jqt="charcoal"] body .go .ar,html[data-jqt="charcoal"] body .go .en,
 html[data-jqt="night"] body .go .ar,html[data-jqt="night"] body .go .en{
-  color:var(--sc-bg)!important;background:transparent!important}
+  color:var(--sc-ink)!important;background:transparent!important}
