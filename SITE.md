@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | الموقع | روابطي |
-| الرابط الحيّ | https://rawabti.pages.dev |
+| الرابط الحيّ | https://samisaleh875-ai.github.io/rawabti/ |
 | مشروع Cloudflare | `rawabti` |
 | الريبو | https://github.com/samisaleh875-ai/rawabti |
 | آخر نشرة | d664db42 |

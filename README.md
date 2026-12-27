@@ -1,21 +1,14 @@
 # روابطي
 
-**الموقع الحيّ:** https://rawabti.pages.dev
-**الاستضافة:** Cloudflare Pages — اسم المشروع `rawabti`
+**الموقع الحيّ:** https://samisaleh875-ai.github.io/rawabti/
+**الاستضافة:** GitHub Pages — المشروع بيتنشر تحت `/rawabti/` من نفس المستودع
 **المستودع ده هو المصدر:** أي تعديل على الموقع يبدأ من هنا، والنشر من هنا. مفيش تعديل مباشر على Cloudflare بعد كده.
 
 ## النشر
 
-```bash
-export CLOUDFLARE_API_TOKEN=<توكن Pages>
-npx wrangler pages deploy . --project-name rawabti --branch main
-```
-
-محتاج توكن Cloudflare بصلاحية **Cloudflare Pages: Edit**. التوكن في خزنة سامي، ومش موجود في المستودع.
-اللينك `https://rawabti.pages.dev` بيفضل زي ما هو لأنه مربوط باسم المشروع، مش بالنشرة.
-
-**مفيش نشر تلقائي مع كل push.** النشر قرار بيتاخد بالأمر اللي فوق.
-
+النشر على GitHub Pages تلقائي: أي push على `main` بيشغّل `.github/workflows/gh-pages.yml`،
+والـworkflow بيحوّل المسارات المطلقة لـ`/rawabti/` وينشر الشجرة على
+`https://samisaleh875-ai.github.io/rawabti/`. مفيش خطوة يدوية.
 
 ## الملفات
 
