@@ -42,9 +42,9 @@ jobs:
               o = s
               if OLD:
                   s = s.replace(OLD, NEW)
-              s = re.sub(r'(href|src|action|content|data-[a-z-]+)="/(?!/|rawabti/)', r'\1="' + P + '/', s)
-              s = re.sub(r'url\(/(?!/|rawabti/)', 'url(' + P + '/', s)
-              s = re.sub(r"(['\"`])/(?!/|rawabti/)([A-Za-z0-9_.-]+)", r"\1" + P + r"/\2", s)
+              s = re.sub(r'(href|src|action|content|data-[a-z-]+)="/(?!/|rawabti/|sami-apps/)', r'\1="' + P + '/', s)
+              s = re.sub(r'url\(/(?!/|rawabti/|sami-apps/)', 'url(' + P + '/', s)
+              s = re.sub(r"(['\"`])/(?!/|rawabti/|sami-apps/)([A-Za-z0-9_.-]+)", r"\1" + P + r"/\2", s)
               if s != o:
                   open(f, 'w', encoding='utf-8').write(s); n += 1
           print('اتعدل:', n)
