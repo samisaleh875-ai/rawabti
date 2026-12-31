@@ -508,12 +508,12 @@ sami-a11y{top:calc(var(--std-hdr-h,0px) + 12px)!important}
   }
   var form=document.getElementById('stdSearchForm');
   if(form){
-    form.setAttribute('action','/');
+    form.setAttribute('action','/rawabti/');
     form.addEventListener('submit',function(e){
       e.preventDefault();
       var q=document.getElementById('stdQ').value;
       if(!run(q)) return;
-      try{ history.replaceState(null,'', q? ('/?q='+encodeURIComponent(q)) : location.pathname); }catch(_){}
+      try{ history.replaceState(null,'', q? ('/rawabti/?q='+encodeURIComponent(q)) : location.pathname); }catch(_){}
     },true);
   }
   try{ var q0=new URLSearchParams(location.search).get('q'); if(q0){ var el=document.getElementById('stdQ'); if(el) el.value=q0; setTimeout(function(){run(q0);},400); } }catch(_){}
